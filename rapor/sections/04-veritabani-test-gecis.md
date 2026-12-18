@@ -271,7 +271,7 @@ Yüregir (2001, Bölüm 8.3.d ve Çizelge 8.3), program ve veritabanı test sena
 
 * **Test Edilen Modül / Sistem:** EgeMasraf SQLite 3 Fiziksel Veritabanı, Kısıtlar ve İş Kuralı Sorguları (`01`–`04` SQL Betikleri)
 * **Program / Veritabanı Zorluk Derecesi:** 3 / 4 (Çok aşamalı iş akışı, kısmi tekil indeks ve 4 koşullu karar kuralı)
-* **Testi Yapan Kişi:** `[Ad Soyad]` (`[Öğrenci No]`) | **Test Tarihi:** 25.12.2026 | **Test Süresi:** 45 dk | **Ortam:** SQLite 3.50.6
+* **Testi Yapan Kişi:** `MEHMET ÇAĞLAR` (`2501022006`) | **Test Tarihi:** 25.12.2026 | **Test Süresi:** 45 dk | **Ortam:** SQLite 3.50.6
 
 **Tablo 4.11.** Test Spesifikasyonu ve Canlı Doğrulama Sonuçları (Çizelge 8.3 — `T-01..T-08`)
 
