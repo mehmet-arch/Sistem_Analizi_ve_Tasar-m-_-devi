@@ -15,8 +15,8 @@
 | **Kurgusal Kurum** | Ege Lojistik ve Mühendislik A.Ş. |
 | **Ders** | Bilişim Sistemleri ve Teknolojileri Bölümü – Sistem Analizi ve Tasarımı |
 | **Öğretim Elemanı** | Tuncay Sevindik |
-| **Hazırlayan** | [Ad Soyad] |
-| **Öğrenci No** | [Öğrenci No] |
+| **Hazırlayan** | MEHMET ÇAĞLAR |
+| **Öğrenci No** | 2501022006 |
 | **Teslim Tarihi** | 25.12.2026 |
 | **Kaynak Kitap** | Oya H. Yüregir, *Bilişimde Sistem Analizi ve Tasarımı* (Nobel Kitabevi, 2001) |
 | **Veritabanı / Arayüz** | SQLite 3 (`PRAGMA foreign_keys = ON`) / Google Stitch (Masaüstü Kurumsal Web) |
