@@ -8,8 +8,8 @@
 | **Kurgusal Kurum** | Ege Lojistik ve Mühendislik A.Ş. |
 | **Ders** | Bilişim Sistemleri ve Teknolojileri Bölümü – Sistem Analizi ve Tasarımı |
 | **Öğretim Elemanı** | Tuncay Sevindik |
-| **Hazırlayan** | `[Ad Soyad]` |
-| **Öğrenci No** | `[Öğrenci No]` |
+| **Hazırlayan** | MEHMET ÇAĞLAR |
+| **Öğrenci No** | 2501022006 |
 | **Teslim Tarihi** | 25.12.2026 |
 | **Kaynak Kitap** | Oya H. Yüregir, *Bilişimde Sistem Analizi ve Tasarımı* (Nobel Kitabevi, 2001) |
 
@@ -65,7 +65,7 @@ Sistem_Analizi_ve_Tasar-m-_-devi/
 
 ---
 
-## Kapak Bilgilerini (`[Ad Soyad]`, `[Öğrenci No]`) Güncelleme
+## Kapak Bilgilerini (MEHMET ÇAĞLAR, 2501022006) Güncelleme
 
 Teslim öncesinde kendi ad soyad ve öğrenci numaranızı işlemek için şu dosyalardaki `[Ad Soyad]` ve `[Öğrenci No]` yer tutucularını güncelleyin:
 
