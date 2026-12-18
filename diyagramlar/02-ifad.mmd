@@ -1,0 +1,41 @@
+flowchart TD
+    ROOT("EgeMasraf<br/>Masraf ve Avans Yönetimi")
+
+    F1("1. Talep İşlemleri")
+    F2("2. Kontrol ve Onay İşlemleri")
+    F3("3. Muhasebe ve Ödeme İşlemleri")
+    F4("4. Raporlama ve Parametre Yönetimi")
+
+    F11("1.1 Talep ve Fiş Girişi<br/>(VAD 1.0)")
+    F12("1.2 Taslak Düzenleme ve<br/>Durum İzleme (VAD 1.0)")
+
+    F21("2.1 Belge, Limit ve<br/>Bütçe Kontrolü (VAD 2.0)")
+    F22("2.2 Yönetici Onay ve<br/>Ret İşlemi (VAD 3.0)")
+
+    F31("3.1 Muhasebe Belge ve<br/>IBAN İncelemesi (VAD 4.0)")
+    F32("3.2 Ödeme ve Dekont Kaydı<br/>(VAD 4.0)")
+
+    F41("4.1 Departman Bütçe ve<br/>Masraf Raporlama (VAD 5.0)")
+    F42("4.2 Kategori Üst Limit ve<br/>Bütçe Tanımı (VAD 2.0)")
+
+    ROOT --- F1
+    ROOT --- F2
+    ROOT --- F3
+    ROOT --- F4
+
+    F1 --- F11
+    F1 --- F12
+    F2 --- F21
+    F2 --- F22
+    F3 --- F31
+    F3 --- F32
+    F4 --- F41
+    F4 --- F42
+
+    classDef rootStyle fill:#0F2D52,stroke:#0F2D52,color:#FFFFFF,font-weight:bold
+    classDef level2Style fill:#1D63B8,stroke:#0F2D52,color:#FFFFFF,font-weight:bold
+    classDef level3Style fill:#EFF6FF,stroke:#1D63B8,color:#1A2433
+
+    class ROOT rootStyle
+    class F1,F2,F3,F4 level2Style
+    class F11,F12,F21,F22,F31,F32,F41,F42 level3Style

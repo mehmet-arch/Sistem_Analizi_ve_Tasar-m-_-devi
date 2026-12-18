@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1020" viewBox="0 0 1320 1020">
+  <defs>
+    <style>text { font-family: Liberation Sans, DejaVu Sans, Arial, sans-serif; }</style>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D63B8"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+  <rect width="1320" height="1020" fill="#FFFFFF"/>
+  <rect width="1320" height="62" fill="#0F2D52"/>
+  <text x="28" y="25" font-size="18" font-weight="bold" fill="#FFFFFF">Rol Aktivite Diyagramı (RAD — Yüregir Şekil 6.8)</text>
+  <text x="28" y="46" font-size="12" fill="#CBD5E1">3 Rol Sütunu: Çalışan | Departman Yöneticisi | Muhasebe Uzmanı — Kaynak: diyagramlar/drawio/11-rol-aktivite-diyagrami.drawio</text>
+
+  <!-- Swimlanes -->
+  <rect x="28" y="80" width="398" height="868" rx="10" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2"/>
+  <rect x="28" y="80" width="398" height="40" rx="8" fill="#0F2D52"/>
+  <text x="227" y="100" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Rol 1: Çalışan (Calisan)</text>
+
+  <rect x="460" y="80" width="398" height="868" rx="10" fill="#F8FAFC" stroke="#1D63B8" stroke-width="2"/>
+  <rect x="460" y="80" width="398" height="40" rx="8" fill="#1D63B8"/>
+  <text x="659" y="100" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Rol 2: Departman Yöneticisi (Yonetici)</text>
+
+  <rect x="892" y="80" width="398" height="868" rx="10" fill="#F8FAFC" stroke="#0F766E" stroke-width="2"/>
+  <rect x="892" y="80" width="398" height="40" rx="8" fill="#0F766E"/>
+  <text x="1091" y="100" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Rol 3: Muhasebe Uzmanı (Muhasebe)</text>
+
+  <!-- Lane 1 boxes -->
+  <rect x="82" y="142" width="290" height="54" rx="6" fill="#1E293B"/>
+  <text x="227" y="162" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">■ 1. Masraf / Avans Talebi ve</text>
+  <text x="227" y="180" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Harcama Kalemlerini Girer (E-03)</text>
+
+  <rect x="155" y="216" width="144" height="26" rx="13" fill="#DBEAFE" stroke="#1D63B8"/>
+  <text x="227" y="229" font-size="11" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="central">Durum: Taslak</text>
+
+  <polygon points="227,264 335,305 227,346 119,305" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="227" y="297" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle">∇ K1–K4 Kural Kontrolü</text>
+  <text x="227" y="314" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle">(Zorunlu belge tam mı?)</text>
+
+  <rect x="92" y="384" width="270" height="50" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2.2"/>
+  <text x="227" y="403" font-size="11.5" font-weight="bold" fill="#0F2D52" text-anchor="middle">□ Onaya Gönderir</text>
+  <text x="227" y="420" font-size="10.5" fill="#334155" text-anchor="middle">(Etkileşim → Departman Yöneticisi)</text>
+
+  <rect x="82" y="618" width="290" height="52" rx="6" fill="#991B1B"/>
+  <text x="227" y="638" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">■ Ret Bildirimi ve Gerekçesini</text>
+  <text x="227" y="656" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Görüntüler (E-02)</text>
+
+  <rect x="145" y="688" width="164" height="26" rx="13" fill="#FEE2E2" stroke="#B91C1C"/>
+  <text x="227" y="701" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" dominant-baseline="central">Durum: Reddedildi</text>
+
+  <rect x="82" y="810" width="290" height="56" rx="6" fill="#14532D"/>
+  <text x="227" y="830" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">■ Ödeme Dekont Numarasını</text>
+  <text x="227" y="849" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">(dekont_no) ve Sonucu İzler (E-02)</text>
+
+  <rect x="155" y="886" width="144" height="26" rx="13" fill="#DCFCE7" stroke="#15803D"/>
+  <text x="227" y="899" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" dominant-baseline="central">Durum: Odendi</text>
+
+  <!-- Lane 2 boxes -->
+  <rect x="524" y="384" width="270" height="50" fill="#FFFFFF" stroke="#1D63B8" stroke-width="2.2"/>
+  <text x="659" y="403" font-size="11.5" font-weight="bold" fill="#0F2D52" text-anchor="middle">□ Onay Bekleyen Talebi ve</text>
+  <text x="659" y="420" font-size="10.5" fill="#334155" text-anchor="middle">Bütçe Özetini Alır (E-04)</text>
+
+  <rect x="560" y="454" width="198" height="26" rx="13" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="659" y="467" font-size="11" font-weight="bold" fill="#92400E" text-anchor="middle" dominant-baseline="central">Durum: Yonetici_Onayinda</text>
+
+  <rect x="514" y="502" width="290" height="54" rx="6" fill="#1E293B"/>
+  <text x="659" y="522" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">■ Kalemleri, Kural Uyarılarını ve</text>
+  <text x="659" y="540" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Departman Bütçesini İnceler</text>
+
+  <polygon points="659,580 755,618 659,656 563,618" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="659" y="611" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle">∇ Yönetici Kararı</text>
+  <text x="659" y="628" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle">(Onay / Ret?)</text>
+
+  <rect x="520" y="694" width="278" height="52" fill="#FFFFFF" stroke="#1D63B8" stroke-width="2.2"/>
+  <text x="659" y="714" font-size="11.5" font-weight="bold" fill="#0F2D52" text-anchor="middle">□ Onay Kaydını Yazar ve</text>
+  <text x="659" y="732" font-size="10.5" fill="#334155" text-anchor="middle">Muhasebeye İletir (onay_odeme)</text>
+
+  <!-- Lane 3 boxes -->
+  <rect x="956" y="490" width="270" height="52" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.2"/>
+  <text x="1091" y="510" font-size="11.5" font-weight="bold" fill="#0F2D52" text-anchor="middle">□ Yönetici Onaylı Talebi</text>
+  <text x="1091" y="528" font-size="10.5" fill="#334155" text-anchor="middle">Kuyruktan Alır (E-05)</text>
+
+  <rect x="984" y="562" width="214" height="26" rx="13" fill="#DBEAFE" stroke="#1D63B8"/>
+  <text x="1091" y="575" font-size="11" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="central">Durum: Muhasebe_Incelemede</text>
+
+  <rect x="946" y="608" width="290" height="54" rx="6" fill="#1E293B"/>
+  <text x="1091" y="628" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">■ Fiş/Fatura Belgelerini ve</text>
+  <text x="1091" y="646" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Çalışan IBAN Bilgisini Doğrular</text>
+
+  <polygon points="1091,684 1185,720 1091,756 997,720" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="1091" y="714" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle">∇ Muhasebe</text>
+  <text x="1091" y="730" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle">Kontrol Kararı?</text>
+
+  <rect x="942" y="782" width="298" height="56" rx="6" fill="#0F766E"/>
+  <text x="1091" y="802" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">■ Onaylar (Onaylandi), Ödeme Yapar</text>
+  <text x="1091" y="821" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ve Banka dekont_no Kaydeder (E-05)</text>
+
+  <rect x="956" y="860" width="270" height="50" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.2"/>
+  <text x="1091" y="879" font-size="11.5" font-weight="bold" fill="#0F2D52" text-anchor="middle">□ Ödeme ve Dekont Bildirimi</text>
+  <text x="1091" y="897" font-size="10.5" fill="#334155" text-anchor="middle">(Etkileşim → Çalışan)</text>
+
+  <!-- Vertical flow arrows -->
+  <line x1="227" y1="196" x2="227" y2="213" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="227" y1="242" x2="227" y2="261" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="227" y1="346" x2="227" y2="380" stroke="#15803D" stroke-width="2" marker-end="url(#ar-g)"/>
+  <text x="248" y="366" font-size="10.5" font-weight="bold" fill="#15803D">Evet</text>
+  <polyline points="119,305 56,305 56,169 78,169" fill="none" stroke="#B91C1C" stroke-width="2" marker-end="url(#ar-r)"/>
+  <text x="64" y="236" font-size="10" font-weight="bold" fill="#B91C1C">Hayır (Eksik Belge)</text>
+  <line x1="227" y1="670" x2="227" y2="685" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <line x1="227" y1="866" x2="227" y2="883" stroke="#15803D" stroke-width="1.8" marker-end="url(#ar-g)"/>
+
+  <line x1="659" y1="434" x2="659" y2="451" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="659" y1="480" x2="659" y2="498" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="659" y1="556" x2="659" y2="577" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="659" y1="656" x2="659" y2="690" stroke="#15803D" stroke-width="2" marker-end="url(#ar-g)"/>
+  <text x="684" y="676" font-size="10.5" font-weight="bold" fill="#15803D">Onay</text>
+
+  <line x1="1091" y1="542" x2="1091" y2="559" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="1091" y1="588" x2="1091" y2="604" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="1091" y1="662" x2="1091" y2="681" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="1091" y1="756" x2="1091" y2="778" stroke="#15803D" stroke-width="2" marker-end="url(#ar-g)"/>
+  <text x="1116" y="771" font-size="10.5" font-weight="bold" fill="#15803D">Onay</text>
+  <line x1="1091" y1="838" x2="1091" y2="856" stroke="#334155" stroke-width="1.8" marker-end="url(#ar)"/>
+
+  <!-- Cross-swimlane interaction lines -->
+  <line x1="362" y1="409" x2="520" y2="409" stroke="#1D63B8" stroke-width="2.2" stroke-dasharray="6,3" marker-end="url(#ar-b)"/>
+  <rect x="404" y="388" width="76" height="18" rx="3" fill="#FFFFFF" stroke="#1D63B8"/>
+  <text x="442" y="397" font-size="10" font-weight="bold" fill="#1D63B8" text-anchor="middle" dominant-baseline="central">Talep İletimi</text>
+
+  <polyline points="563,618 442,618 442,640 376,640" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#ar-r)"/>
+  <rect x="400" y="596" width="84" height="18" rx="3" fill="#FFFFFF" stroke="#B91C1C"/>
+  <text x="442" y="605" font-size="10" font-weight="bold" fill="#B91C1C" text-anchor="middle" dominant-baseline="central">Yönetici Reddi</text>
+
+  <polyline points="798,720 875,720 875,516 952,516" fill="none" stroke="#1D63B8" stroke-width="2.2" stroke-dasharray="6,3" marker-end="url(#ar-b)"/>
+  <rect x="822" y="590" width="106" height="18" rx="3" fill="#FFFFFF" stroke="#1D63B8"/>
+  <text x="875" y="599" font-size="10" font-weight="bold" fill="#1D63B8" text-anchor="middle" dominant-baseline="central">Muhasebeye Sevk</text>
+
+  <polyline points="997,720 875,720 875,768 442,768 442,654 376,654" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#ar-r)"/>
+  <rect x="615" y="759" width="104" height="18" rx="3" fill="#FFFFFF" stroke="#B91C1C"/>
+  <text x="667" y="768" font-size="10" font-weight="bold" fill="#B91C1C" text-anchor="middle" dominant-baseline="central">Muhasebe Reddi</text>
+
+  <polyline points="956,885 442,885 442,838 376,838" fill="none" stroke="#15803D" stroke-width="2.2" stroke-dasharray="6,3" marker-end="url(#ar-g)"/>
+  <rect x="600" y="876" width="150" height="18" rx="3" fill="#FFFFFF" stroke="#15803D"/>
+  <text x="675" y="885" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Ödeme &amp; Dekont Bildirimi</text>
+
+  <!-- Footer -->
+  <rect x="28" y="962" width="1262" height="42" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="659" y="983" font-size="11.2" fill="#334155" text-anchor="middle" dominant-baseline="central">RAD Notasyonu (Yüregir Şekil 6.8): ■ Rol Eylemi  •  □ Karşılıklı Etkileşim  •  ∇ Koşula Bağlı Dal  •  Durum Etiketleri: 6 İş Akışı Durumu  •  İhtiyaçlar: İ-02, İ-04..İ-10</text>
+</svg>

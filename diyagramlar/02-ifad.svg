@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="560" viewBox="0 0 1360 560">
+  <defs>
+    <style>
+      text { font-family: Liberation Sans, DejaVu Sans, Arial, sans-serif; }
+      .mono { font-family: Liberation Mono, DejaVu Sans Mono, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2D52"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D63B8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect x="0" y="0" width="1360" height="560" fill="#FFFFFF"/>
+  
+  <rect x="0" y="0" width="1360" height="62" fill="#0F2D52"/>
+  <text x="28" y="25" font-size="18" font-weight="bold" fill="#FFFFFF">İş Fonksiyonları Ayrıştırma Diyagramı (İFAD — 3 Düzey)</text>
+  <text x="28" y="46" font-size="12" fill="#CBD5E1">Yüregir Şekil 6.4 (6.4.2) | Kök → 4 Ana Fonksiyon → 8 Alt Fonksiyon (1. Düzey VAD 1.0–5.0 ile %100 Eşleşmeli)</text>
+
+<rect x="490.0" y="90" width="380" height="62" rx="12" fill="#0F2D52" filter="url(#shadow)"/>
+<text x="680.0" y="111.5" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">0. EgeMasraf</text>
+<text x="680.0" y="130.5" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Masraf, Harcama ve Avans Yönetimi</text>
+<line x1="680.0" y1="152" x2="680.0" y2="182" stroke="#0F2D52" stroke-width="2.2"/>
+<line x1="180" y1="182" x2="1180" y2="182" stroke="#0F2D52" stroke-width="2.2"/>
+<line x1="180" y1="182" x2="180" y2="212" stroke="#0F2D52" stroke-width="2.2"/>
+<rect x="35.0" y="212" width="290" height="56" rx="10" fill="#1D63B8" stroke="#0F2D52" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="180" y="240.0" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1. Talep İşlemleri</text>
+<line x1="180" y1="268" x2="180" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="98" y1="304" x2="262" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="98" y1="304" x2="98" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="22.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="98" y="376.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">1.1 Talep ve Fiş Girişi</text>
+<rect x="58.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="98.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 1.0</text>
+<line x1="262" y1="304" x2="262" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="186.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="262" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">1.2 Taslak Düzenleme ve</text>
+<text x="262" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Durum İzleme</text>
+<rect x="222.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="262.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 1.0</text>
+<line x1="510" y1="182" x2="510" y2="212" stroke="#0F2D52" stroke-width="2.2"/>
+<rect x="365.0" y="212" width="290" height="56" rx="10" fill="#1D63B8" stroke="#0F2D52" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="510" y="240.0" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2. Kontrol ve Onay İşlemleri</text>
+<line x1="510" y1="268" x2="510" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="428" y1="304" x2="592" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="428" y1="304" x2="428" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="352.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="428" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">2.1 Belge, Limit ve</text>
+<text x="428" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Bütçe Kontrolü</text>
+<rect x="388.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="428.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 2.0</text>
+<line x1="592" y1="304" x2="592" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="516.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="592" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">2.2 Yönetici Onay ve</text>
+<text x="592" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Ret İşlemi</text>
+<rect x="552.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="592.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 3.0</text>
+<line x1="845" y1="182" x2="845" y2="212" stroke="#0F2D52" stroke-width="2.2"/>
+<rect x="700.0" y="212" width="290" height="56" rx="10" fill="#1D63B8" stroke="#0F2D52" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="845" y="240.0" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3. Muhasebe ve Ödeme İşlemleri</text>
+<line x1="845" y1="268" x2="845" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="763" y1="304" x2="927" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="763" y1="304" x2="763" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="687.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="763" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">3.1 Muhasebe Belge ve</text>
+<text x="763" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">IBAN İncelemesi</text>
+<rect x="723.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="763.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 4.0</text>
+<line x1="927" y1="304" x2="927" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="851.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="927" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">3.2 Ödeme ve</text>
+<text x="927" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Dekont Kaydı</text>
+<rect x="887.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="927.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 4.0</text>
+<line x1="1180" y1="182" x2="1180" y2="212" stroke="#0F2D52" stroke-width="2.2"/>
+<rect x="1035.0" y="212" width="290" height="56" rx="10" fill="#1D63B8" stroke="#0F2D52" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1180" y="240.0" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">4. Raporlama ve Parametre Yönetimi</text>
+<line x1="1180" y1="268" x2="1180" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="1098" y1="304" x2="1262" y2="304" stroke="#1D63B8" stroke-width="1.8"/>
+<line x1="1098" y1="304" x2="1098" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="1022.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1098" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">4.1 Departman Bütçe ve</text>
+<text x="1098" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Masraf Raporlama</text>
+<rect x="1058.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="1098.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 5.0</text>
+<line x1="1262" y1="304" x2="1262" y2="342" stroke="#1D63B8" stroke-width="1.8"/>
+<rect x="1186.0" y="342" width="152" height="92" rx="10" fill="#EFF6FF" stroke="#1D63B8" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1262" y="368.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">4.2 Kategori Üst Limit ve</text>
+<text x="1262" y="384.0" font-size="11.5" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Bütçe Tanımı</text>
+<rect x="1222.0" y="406" width="80" height="20" rx="10" fill="#DBEAFE" stroke="#1D63B8" stroke-width="0.8"/>
+<text x="1262.0" y="416" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">VAD 2.0</text>
+<rect x="28" y="478" width="1304" height="52" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="680.0" y="495.0" font-size="11.5" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Düzey 1 (Kök): Sistem Kapsamı  •  Düzey 2: 4 Ana İş Fonksiyonu  •  Düzey 3: 8 Alt İş Fonksiyonu (Yüregir 6.4.2: En fazla 3 düzey, akış yönü gösterilmez)</text>
+<text x="680.0" y="513.0" font-size="11.5" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Karşılanan İhtiyaçlar: İ-01, İ-02, İ-03, İ-04, İ-05, İ-06, İ-07, İ-08, İ-09, İ-10, İ-11, İ-12</text>
+</svg>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1020" viewBox="0 0 1480 1020">
+  <defs>
+    <style>
+      text { font-family: Liberation Sans, DejaVu Sans, Arial, sans-serif; }
+      .mono { font-family: Liberation Mono, DejaVu Sans Mono, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2D52"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D63B8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect x="0" y="0" width="1480" height="1020" fill="#FFFFFF"/>
+  
+  <rect x="0" y="0" width="1480" height="62" fill="#0F2D52"/>
+  <text x="28" y="25" font-size="18" font-weight="bold" fill="#FFFFFF">UML Sınıf Diyagramı (Nesne Yönelimli Alan Modeli)</text>
+  <text x="28" y="46" font-size="12" fill="#CBD5E1">Yüregir Bölüm 10.3 Güncel Karşılığı | 6 Domain Sınıfı • 44 Özel Öznitelik (-) • İş Metotları (+) • Çokluk ve Bileşimler</text>
+
+<rect x="50" y="92" width="345" height="198" rx="6" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<path d="M 50 126 L 50 98 Q 50 92 56 92 L 389 92 Q 395 92 395 98 L 395 126 Z" fill="#0F2D52"/>
+<text x="222.5" y="109.0" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Departman</text>
+<text x="62" y="140" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- departman_id: int</text>
+<text x="62" y="160" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- departman_kodu: string</text>
+<text x="62" y="180" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- departman_adi: string</text>
+<text x="62" y="200" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- aylik_butce: real</text>
+<text x="62" y="220" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- yonetici_adi: string</text>
+<line x1="50" y1="238" x2="395" y2="238" stroke="#1D63B8" stroke-width="1.4"/>
+<rect x="51" y="239" width="343" height="50" fill="#F8FAFC"/>
+<text x="62" y="252" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ kalanButceHesapla(ay: string): real</text>
+<text x="62" y="272" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ butceGuncelle(yeniButce: real): void</text>
+<rect x="555" y="92" width="365" height="278" rx="6" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<path d="M 555 126 L 555 98 Q 555 92 561 92 L 914 92 Q 920 92 920 98 L 920 126 Z" fill="#0F2D52"/>
+<text x="737.5" y="109.0" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Calisan</text>
+<text x="567" y="140" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- calisan_id: int</text>
+<text x="567" y="160" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- departman_id: int</text>
+<text x="567" y="180" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- sicil_no: string</text>
+<text x="567" y="200" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- ad_soyad: string</text>
+<text x="567" y="220" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- eposta: string</text>
+<text x="567" y="240" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- rol: string</text>
+<text x="567" y="260" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- unvan: string</text>
+<text x="567" y="280" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- iban: string</text>
+<text x="567" y="300" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- aktif_mi: int</text>
+<line x1="555" y1="318" x2="920" y2="318" stroke="#1D63B8" stroke-width="1.4"/>
+<rect x="556" y="319" width="363" height="50" fill="#F8FAFC"/>
+<text x="567" y="332" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ kimlikDogrula(eposta: string): bool</text>
+<text x="567" y="352" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ ibanGuncelle(yeniIban: string): void</text>
+<rect x="1075" y="92" width="355" height="258" rx="6" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<path d="M 1075 126 L 1075 98 Q 1075 92 1081 92 L 1424 92 Q 1430 92 1430 98 L 1430 126 Z" fill="#0F2D52"/>
+<text x="1252.5" y="109.0" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">OnayOdeme</text>
+<text x="1087" y="140" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- islem_id: int</text>
+<text x="1087" y="160" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- talep_id: int</text>
+<text x="1087" y="180" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- islem_yapan_id: int</text>
+<text x="1087" y="200" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- asama: string</text>
+<text x="1087" y="220" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- karar: string</text>
+<text x="1087" y="240" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- islem_tarihi: datetime</text>
+<text x="1087" y="260" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- aciklama: string</text>
+<text x="1087" y="280" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- dekont_no: string</text>
+<line x1="1075" y1="298" x2="1430" y2="298" stroke="#1D63B8" stroke-width="1.4"/>
+<rect x="1076" y="299" width="353" height="50" fill="#F8FAFC"/>
+<text x="1087" y="312" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ onayKaydet(): void</text>
+<text x="1087" y="332" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ odemeDekontKaydet(dekontNo: string): void</text>
+<rect x="50" y="560" width="345" height="198" rx="6" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<path d="M 50 594 L 50 566 Q 50 560 56 560 L 389 560 Q 395 560 395 566 L 395 594 Z" fill="#0F2D52"/>
+<text x="222.5" y="577.0" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">MasrafKategorisi</text>
+<text x="62" y="608" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- kategori_id: int</text>
+<text x="62" y="628" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- kategori_kodu: string</text>
+<text x="62" y="648" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- kategori_adi: string</text>
+<text x="62" y="668" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- ust_limit: real</text>
+<text x="62" y="688" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- belge_zorunlu: int</text>
+<line x1="50" y1="706" x2="395" y2="706" stroke="#1D63B8" stroke-width="1.4"/>
+<rect x="51" y="707" width="343" height="50" fill="#F8FAFC"/>
+<text x="62" y="720" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ limitKontrolEt(tutar: real): bool</text>
+<text x="62" y="740" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ limitGuncelle(yeniLimit: real): void</text>
+<rect x="555" y="515" width="365" height="278" rx="6" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<path d="M 555 549 L 555 521 Q 555 515 561 515 L 914 515 Q 920 515 920 521 L 920 549 Z" fill="#0F2D52"/>
+<text x="737.5" y="532.0" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">MasrafTalebi</text>
+<text x="567" y="563" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- talep_id: int</text>
+<text x="567" y="583" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- calisan_id: int</text>
+<text x="567" y="603" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- talep_no: string</text>
+<text x="567" y="623" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- talep_turu: string</text>
+<text x="567" y="643" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- talep_tarihi: date</text>
+<text x="567" y="663" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- aciklama: string</text>
+<text x="567" y="683" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- toplam_tutar: real</text>
+<text x="567" y="703" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- durum: string</text>
+<line x1="555" y1="721" x2="920" y2="721" stroke="#1D63B8" stroke-width="1.4"/>
+<rect x="556" y="722" width="363" height="70" fill="#F8FAFC"/>
+<text x="567" y="735" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ toplamTutarHesapla(): real</text>
+<text x="567" y="755" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ onayaGonder(): string</text>
+<text x="567" y="775" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ durumGuncelle(yeniDurum: string): void</text>
+<rect x="1075" y="515" width="355" height="258" rx="6" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<path d="M 1075 549 L 1075 521 Q 1075 515 1081 515 L 1424 515 Q 1430 515 1430 521 L 1430 549 Z" fill="#0F2D52"/>
+<text x="1252.5" y="532.0" font-size="13.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">MasrafKalemi</text>
+<text x="1087" y="563" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- kalem_id: int</text>
+<text x="1087" y="583" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- talep_id: int</text>
+<text x="1087" y="603" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- kategori_id: int</text>
+<text x="1087" y="623" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- harcama_tarihi: date</text>
+<text x="1087" y="643" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- satici_adi: string</text>
+<text x="1087" y="663" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- belge_no: string</text>
+<text x="1087" y="683" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- tutar: real</text>
+<text x="1087" y="703" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- belge_ekli: int</text>
+<text x="1087" y="723" font-size="11" fill="#1A2433" dominant-baseline="central" class="mono">- kalem_aciklama: string</text>
+<line x1="1075" y1="741" x2="1430" y2="741" stroke="#1D63B8" stroke-width="1.4"/>
+<rect x="1076" y="742" width="353" height="30" fill="#F8FAFC"/>
+<text x="1087" y="755" font-size="10.8" font-weight="bold" fill="#0F2D52" dominant-baseline="central" class="mono">+ belgeGecerliMi(): bool</text>
+<polyline points="395,190 555,190" fill="none" stroke="#0F2D52" stroke-width="2"/>
+<polygon points="395,190 404,196 413,190 404,184" fill="#FFFFFF" stroke="#0F2D52" stroke-width="2"/>
+<text x="420" y="178" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1</text>
+<text x="536" y="178" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1..*</text>
+<rect x="435.5" y="197.0" width="79.0" height="18" rx="4" fill="#EFF6FF" stroke="#1D63B8" stroke-width="0.9"/>
+<text x="475" y="206" font-size="10.8" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">barındırır</text>
+<polyline points="738,370 738,511" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<text x="722" y="388" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1</text>
+<text x="718" y="502" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">0..*</text>
+<rect x="701.8" y="433.0" width="72.5" height="18" rx="4" fill="#EFF6FF" stroke="#1D63B8" stroke-width="0.9"/>
+<text x="738" y="442" font-size="10.8" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">oluşturur</text>
+<polyline points="920,645 1075,645" fill="none" stroke="#0F2D52" stroke-width="2"/>
+<polygon points="920,645 929,651 938,645 929,639" fill="#0F2D52" stroke="#0F2D52" stroke-width="2"/>
+<text x="946" y="632" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1</text>
+<text x="1054" y="632" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1..*</text>
+<rect x="971.5" y="653.0" width="53.0" height="18" rx="4" fill="#EFF6FF" stroke="#1D63B8" stroke-width="0.9"/>
+<text x="998" y="662" font-size="10.8" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">içerir</text>
+<polyline points="222,758 222,875 1252,875 1252,776" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<text x="208" y="776" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1</text>
+<text x="1276" y="792" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">0..*</text>
+<rect x="688.8" y="866.0" width="98.5" height="18" rx="4" fill="#EFF6FF" stroke="#1D63B8" stroke-width="0.9"/>
+<text x="738" y="875" font-size="10.8" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">sınıflandırır</text>
+<polyline points="920,565 998,565 998,295 1075,295" fill="none" stroke="#0F2D52" stroke-width="2"/>
+<polygon points="920,565 929,571 938,565 929,559" fill="#0F2D52" stroke="#0F2D52" stroke-width="2"/>
+<text x="946" y="552" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1</text>
+<text x="1054" y="282" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">0..*</text>
+<rect x="955.2" y="421.0" width="85.5" height="18" rx="4" fill="#EFF6FF" stroke="#1D63B8" stroke-width="0.9"/>
+<text x="998" y="430" font-size="10.8" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">işlem görür</text>
+<polyline points="920,190 1071,190" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<text x="936" y="178" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">1</text>
+<text x="1052" y="178" font-size="11" font-weight="bold" fill="#0F2D52" text-anchor="middle">0..*</text>
+<rect x="945.5" y="197.0" width="105.0" height="18" rx="4" fill="#EFF6FF" stroke="#1D63B8" stroke-width="0.9"/>
+<text x="998" y="206" font-size="10.8" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">gerçekleştirir</text>
+<rect x="50" y="925" width="1380" height="68" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="740.0" y="949.0" font-size="11.2" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Gösterim: ◇— Kümelenme (Aggregation)  •  ◆— Bileşim (Composition / Yaşam Döngüsü Bağımlılığı)  •  → İlişkilendirme (Association)  •  (-) Özel Öznitelik  •  (+) Açık Metot</text>
+<text x="740.0" y="969.0" font-size="11.2" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Yüregir Bölüm 10.3 (Coad &amp; Yourdon Sınıf-&amp;-Nesne) yaklaşımının güncel UML 2.5 karşılığı  •  Veri Sözlüğü ile 44/44 Öznitelik Eşleşmesi  •  İhtiyaçlar: İ-01..İ-12</text>
+</svg>

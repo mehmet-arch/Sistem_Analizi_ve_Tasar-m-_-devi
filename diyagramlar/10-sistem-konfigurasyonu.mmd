@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph L1["1. İstemci Katmanı (Sunum Mantığı)"]
+        C1["İzmir Merkez Ofis (Bornova)<br/>Masaüstü Web Tarayıcı<br/>(Chrome / Edge / Firefox)"]
+        C2["Manisa OSB Saha Ofisi<br/>Masaüstü Web Tarayıcı<br/>(HTML5 / CSS3 / JS)"]
+        C3["Denizli Operasyon Merkezi<br/>Masaüstü Web Tarayıcı<br/>(120 Kullanıcı / ~25 Eşzamanlı)"]
+    end
+
+    subgraph L2["2. Uygulama Sunucusu Katmanı (İş Mantığı)"]
+        NGX["Nginx Reverse Proxy<br/>TLS 1.3 Sonlandırma &<br/>Statik Dosya Sunumu"]
+        API["EgeMasraf REST API Sunucusu<br/>Ubuntu 24.04 LTS Linux VM<br/>4 vCPU | 8 GB RAM | 100 GB NVMe"]
+        ENG["İş Kuralı ve Onay Motoru<br/>Belge, Kategori Limit, Bütçe &<br/>5.000 TL Kademeli Kontrol"]
+        NGX --> API
+        API <--> ENG
+    end
+
+    subgraph L3["3. Veri ve Yedekleme Katmanı (Veritabanı İşlemleme)"]
+        DB[("SQLite 3.x Veritabanı<br/>WAL Modu Etkin<br/>PRAGMA foreign_keys = ON<br/>6 Tablo / 44 Alan")]
+        FS["Şifreli Fiş ve Belge<br/>Dosya Deposu<br/>(Yerel NVMe SSD)"]
+        BKP["Otomatik Şifreli Yedekleme<br/>Her Gün 02:00<br/>Yerel NAS + Bulut Arşiv"]
+    end
+
+    C1 -- "HTTPS / TLS 1.3" --> NGX
+    C2 -- "HTTPS / TLS 1.3 (VPN)" --> NGX
+    C3 -- "HTTPS / TLS 1.3 (VPN)" --> NGX
+
+    API <-->|"SQL / DML"| DB
+    API <-->|"Belge Okuma/Yazma"| FS
+    DB -- "Günlük 02:00 Yedek" --> BKP
+    FS -- "Günlük 02:00 Yedek" --> BKP
+
+    classDef clientStyle fill:#F8FAFC,stroke:#0F2D52,stroke-width:2px,color:#0F2D52,font-weight:bold
+    classDef appStyle fill:#EFF6FF,stroke:#1D63B8,stroke-width:2px,color:#1A2433,font-weight:bold
+    classDef dataStyle fill:#ECFDF5,stroke:#0F766E,stroke-width:2px,color:#134E4A,font-weight:bold
+    classDef bkpStyle fill:#FEF3C7,stroke:#B45309,stroke-width:2px,color:#78350F,font-weight:bold
+
+    class C1,C2,C3 clientStyle
+    class NGX,API,ENG appStyle
+    class DB,FS dataStyle
+    class BKP bkpStyle
