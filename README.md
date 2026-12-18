@@ -63,21 +63,7 @@ Sistem_Analizi_ve_Tasar-m-_-devi/
     └── test-sonuclari.txt                           # Boş SQLite veritabanında alınmış gerçek çıktı günlüğü
 ```
 
----
 
-## Kapak Bilgilerini (MEHMET ÇAĞLAR, 2501022006) Güncelleme
-
-Teslim öncesinde kendi ad soyad ve öğrenci numaranızı işlemek için şu dosyalardaki `[Ad Soyad]` ve `[Öğrenci No]` yer tutucularını güncelleyin:
-
-1. `rapor/sections/00-kapak-ozet.md` (Kapak künyesi ve Görev Dağılımı Tablosu)
-2. `rapor/sections/04-veritabani-test-gecis.md` (Bölüm 4.2 Test Spesifikasyonu üst bilgisi)
-3. `README.md` (Üstteki künye tablosu)
-
-Ardından depo kök dizininde tek komutla PDF'i yeniden üretin:
-
-```bash
-python3 rapor/build_pdf.py
-```
 
 ---
 
