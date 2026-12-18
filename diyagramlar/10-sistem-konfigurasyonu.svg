@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="660" viewBox="0 0 1420 660">
+  <defs>
+    <style>
+      text { font-family: Liberation Sans, DejaVu Sans, Arial, sans-serif; }
+      .mono { font-family: Liberation Mono, DejaVu Sans Mono, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2D52"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D63B8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect x="0" y="0" width="1420" height="660" fill="#FFFFFF"/>
+  
+  <rect x="0" y="0" width="1420" height="62" fill="#0F2D52"/>
+  <text x="28" y="25" font-size="18" font-weight="bold" fill="#FFFFFF">Sistem Konfigürasyonu — 3 Katmanlı İstemci–Sunucu Mimarisi</text>
+  <text x="28" y="46" font-size="12" fill="#CBD5E1">Yüregir Bölüm 3.5.3 (Şekil 3.11) &amp; Çizelge 7.9 | İstemci (Sunum) ↔ Uygulama Sunucusu (İş Mantığı) ↔ SQLite 3 &amp; Yedekleme</text>
+
+<rect x="36" y="92" width="390" height="465" rx="12" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2.2" stroke-dasharray="6,3"/>
+<rect x="36" y="92" width="390" height="48" rx="10" fill="#0F2D52"/>
+<text x="231.0" y="107.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1. İstemci Katmanı</text>
+<text x="231.0" y="124.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Sunum Mantığı (Presentation Layer)</text>
+<rect x="515" y="92" width="400" height="465" rx="12" fill="#EFF6FF" stroke="#1D63B8" stroke-width="2.2" stroke-dasharray="6,3"/>
+<rect x="515" y="92" width="400" height="48" rx="10" fill="#1D63B8"/>
+<text x="715.0" y="107.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2. Uygulama Sunucusu Katmanı</text>
+<text x="715.0" y="124.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">İş Mantığı (Application &amp; Rule Engine)</text>
+<rect x="1000" y="92" width="385" height="465" rx="12" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.2" stroke-dasharray="6,3"/>
+<rect x="1000" y="92" width="385" height="48" rx="10" fill="#0F766E"/>
+<text x="1192.5" y="107.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3. Veri ve Yedekleme Katmanı</text>
+<text x="1192.5" y="124.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Veritabanı İşlemleme Mantığı (Data Layer)</text>
+<rect x="62" y="165" width="338" height="108" rx="8" fill="#FFFFFF" stroke="#0F2D52" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="231.0" y="187" font-size="12.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">İzmir Merkez Ofis (Bornova)</text>
+<line x1="76" y1="201" x2="386" y2="201" stroke="#E2E8F0" stroke-width="1"/>
+<text x="231.0" y="220.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Masaüstü Web Tarayıcı (Chrome / Edge / Firefox)</text>
+<text x="231.0" y="237.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Yönetim, Muhasebe, BT ve İK Birimleri</text>
+<text x="231.0" y="254.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Kurumsal LAN üzerinden HTTPS / TLS 1.3</text>
+<rect x="62" y="295" width="338" height="108" rx="8" fill="#FFFFFF" stroke="#0F2D52" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="231.0" y="317" font-size="12.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">Manisa OSB Saha Ofisi</text>
+<line x1="76" y1="331" x2="386" y2="331" stroke="#E2E8F0" stroke-width="1"/>
+<text x="231.0" y="350.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Masaüstü Web Tarayıcı (HTML5 / CSS3 / JS)</text>
+<text x="231.0" y="367.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Saha Mühendisliği ve Lojistik Personeli</text>
+<text x="231.0" y="384.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Site-to-Site VPN + HTTPS / TLS 1.3</text>
+<rect x="62" y="425" width="338" height="108" rx="8" fill="#FFFFFF" stroke="#0F2D52" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="231.0" y="447" font-size="12.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">Denizli Operasyon Merkezi</text>
+<line x1="76" y1="461" x2="386" y2="461" stroke="#E2E8F0" stroke-width="1"/>
+<text x="231.0" y="480.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Masaüstü Web Tarayıcı (Duyarlı 1440×900)</text>
+<text x="231.0" y="497.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Satış ve Bölgesel Saha Operasyon Ekibi</text>
+<text x="231.0" y="514.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Toplam: 120 Kullanıcı (~25 Eşzamanlı Oturum)</text>
+<rect x="542" y="165" width="346" height="102" rx="8" fill="#FFFFFF" stroke="#1D63B8" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="715.0" y="187" font-size="12.5" font-weight="bold" fill="#1D63B8" text-anchor="middle" dominant-baseline="central">Nginx Reverse Proxy &amp; TLS 1.3</text>
+<line x1="556" y1="201" x2="874" y2="201" stroke="#E2E8F0" stroke-width="1"/>
+<text x="715.0" y="225.5" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">SSL/TLS Sertifika Sonlandırma, Statik Arayüz Sunumu</text>
+<text x="715.0" y="242.5" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Oturum Güvenliği, Rate-Limit ve Erişim Loglama</text>
+<rect x="542" y="295" width="346" height="112" rx="8" fill="#FFFFFF" stroke="#1D63B8" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="715.0" y="317" font-size="12.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">EgeMasraf REST API Sunucusu</text>
+<line x1="556" y1="331" x2="874" y2="331" stroke="#E2E8F0" stroke-width="1"/>
+<text x="715.0" y="352.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Ubuntu 24.04 LTS Linux VM (Kurum İçi Sunucu)</text>
+<text x="715.0" y="369.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Donanım: 4 vCPU  |  8 GB RAM  |  100 GB NVMe SSD</text>
+<text x="715.0" y="386.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Node.js / Python REST API + RBAC Yetkilendirme</text>
+<rect x="542" y="432" width="346" height="102" rx="8" fill="#FFFFFF" stroke="#1D63B8" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="715.0" y="454" font-size="12.5" font-weight="bold" fill="#1D63B8" text-anchor="middle" dominant-baseline="central">İş Kuralı ve Onay Motoru</text>
+<line x1="556" y1="468" x2="874" y2="468" stroke="#E2E8F0" stroke-width="1"/>
+<text x="715.0" y="492.5" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">K1 Belge, K2 Kategori Üst Limit, K3 Bütçe Kontrolü</text>
+<text x="715.0" y="509.5" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">K4 (&gt;5.000 TL) Kademeli Onay ve R-01/02/03 Motoru</text>
+<rect x="1026" y="165" width="332" height="112" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="1192.0" y="187" font-size="12.5" font-weight="bold" fill="#0F766E" text-anchor="middle" dominant-baseline="central">SQLite 3.x İlişkisel Veritabanı</text>
+<line x1="1040" y1="201" x2="1344" y2="201" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1192.0" y="222.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">WAL (Write-Ahead Logging) Modu Etkin</text>
+<text x="1192.0" y="239.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">PRAGMA foreign_keys = ON  •  6 Tablo (3NF) / 44 Alan</text>
+<text x="1192.0" y="256.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">CHECK, UNIQUE ve Kısmi Mükerrer Fiş Kısıtları</text>
+<rect x="1026" y="300" width="332" height="98" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="1192.0" y="322" font-size="12.5" font-weight="bold" fill="#0F766E" text-anchor="middle" dominant-baseline="central">Şifreli Fiş ve Belge Dosya Deposu</text>
+<line x1="1040" y1="336" x2="1344" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1192.0" y="358.5" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Yerel NVMe SSD (AES-256 Disk Şifreleme)</text>
+<text x="1192.0" y="375.5" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Yüklenen Fiş/Fatura PDF &amp; Görsel Ekleri</text>
+<rect x="1026" y="425" width="332" height="108" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="1192.0" y="447" font-size="12.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">Otomatik Şifreli Yedekleme</text>
+<line x1="1040" y1="461" x2="1344" y2="461" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1192.0" y="480.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Her Gün Saat 02:00 Otomatik SQLite .backup</text>
+<text x="1192.0" y="497.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">İki Kopya: Yerel Kurumsal NAS + Bulut Arşiv</text>
+<text x="1192.0" y="514.0" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">RPO ≤ 24 Saat  |  RTO ≤ 2 Saat</text>
+<polyline points="400,218 472,218 472,216 538,216" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<polyline points="400,348 472,348 472,216 538,216" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<polyline points="400,478 472,478 472,216 538,216" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<rect x="415" y="192" width="114" height="36" rx="5" fill="#FFFFFF" stroke="#0F2D52" stroke-width="1.2"/>
+<text x="472" y="203.0" font-size="10.2" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">HTTPS / TLS 1.3</text>
+<text x="472" y="217.0" font-size="10.2" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">(VPN / LAN)</text>
+<line x1="715" y1="267" x2="715" y2="291" stroke="#1D63B8" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="715" y1="407" x2="715" y2="428" stroke="#1D63B8" stroke-width="2" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+<polyline points="892,330 956,330 956,220 1022,220" fill="none" stroke="#0F766E" stroke-width="2.1" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+<rect x="912" y="255" width="88" height="22" rx="4" fill="#FFFFFF" stroke="#0F766E"/>
+<text x="956" y="266" font-size="10.2" font-weight="bold" fill="#0F766E" text-anchor="middle" dominant-baseline="central">SQL / DML</text>
+<line x1="892" y1="350" x2="1022" y2="350" stroke="#0F766E" stroke-width="2.1" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+<rect x="904" y="362" width="106" height="20" rx="4" fill="#FFFFFF" stroke="#0F766E"/>
+<text x="957" y="372" font-size="9.8" font-weight="bold" fill="#0F766E" text-anchor="middle" dominant-baseline="central">Belge Oku/Yaz</text>
+<polyline points="1358,220 1372,220 1372,478 1362,478" fill="none" stroke="#B45309" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow-amber)"/>
+<line x1="1192" y1="398" x2="1192" y2="421" stroke="#B45309" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow-amber)"/>
+<rect x="36" y="578" width="1348" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="710.0" y="596.5" font-size="11.2" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">İşleme Metodu: Etkileşimli (Online) Talep/Onay + Günlük Toplu (Batch) Otomatik Yedekleme  •  Uygulama Türü: Özel Geliştirme Kurumsal Web Uygulaması</text>
+<text x="710.0" y="615.5" font-size="11.2" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">Donanım &amp; Yazılım Özeti: İstemci (PC + Tarayıcı, Ek Kurulum Yok) • Sunucu (Ubuntu 24.04 LTS, 4 vCPU, 8 GB RAM, 100 GB NVMe, SQLite 3 WAL) • Karşılanan İhtiyaçlar: İ-01..İ-12</text>
+</svg>

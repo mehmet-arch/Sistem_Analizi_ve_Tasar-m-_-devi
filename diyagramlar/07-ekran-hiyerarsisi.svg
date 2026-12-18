@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680">
+  <defs>
+    <style>
+      text { font-family: Liberation Sans, DejaVu Sans, Arial, sans-serif; }
+      .mono { font-family: Liberation Mono, DejaVu Sans Mono, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2D52"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D63B8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect x="0" y="0" width="1280" height="680" fill="#FFFFFF"/>
+  
+  <rect x="0" y="0" width="1280" height="62" fill="#0F2D52"/>
+  <text x="28" y="25" font-size="18" font-weight="bold" fill="#FFFFFF">Ekran Hiyerarşi Diyagramı (E-01 .. E-07)</text>
+  <text x="28" y="46" font-size="12" fill="#CBD5E1">Yüregir Şekil 7.3 (7.4.1) | Altıgen = Menü / Rol Yönlendirme  •  Dikdörtgen = Uygulama Ekranı (Google Stitch Uyumlu)</text>
+
+<rect x="515.0" y="84.0" width="250" height="68" rx="6" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<rect x="515.0" y="84.0" width="250" height="24" rx="5" fill="#0F2D52"/>
+<text x="640" y="96.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-01</text>
+<text x="640" y="121.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Giriş Ekranı</text>
+<text x="640" y="138.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">(Tüm Roller — aktif_mi = 1)</text>
+<polygon points="509.0,203.0 771.0,203.0 795.0,232 771.0,261.0 509.0,261.0 485.0,232" fill="#0F2D52" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<text x="640" y="223.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Ana Menü</text>
+<text x="640" y="240.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Rol Bazlı Yetki Yönlendirme</text>
+<line x1="640" y1="152" x2="640" y2="199" stroke="#0F2D52" stroke-width="2.1" marker-end="url(#arrow-navy)"/>
+<rect x="650" y="166" width="128" height="19" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="714" y="175.5" font-size="10.5" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">Giriş Yap (SSO)</text>
+<line x1="640" y1="261" x2="640" y2="292" stroke="#0F2D52" stroke-width="2.1"/>
+<line x1="220" y1="292" x2="1040" y2="292" stroke="#0F2D52" stroke-width="2.1"/>
+<line x1="220" y1="292" x2="220" y2="316" stroke="#0F2D52" stroke-width="2.1" marker-end="url(#arrow-navy)"/>
+<polygon points="119.0,320.0 321.0,320.0 345.0,348 321.0,376.0 119.0,376.0 95.0,348" fill="#1D63B8" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<text x="220" y="339.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Çalışan Menüsü</text>
+<text x="220" y="356.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">(Rol: Calisan)</text>
+<line x1="640" y1="292" x2="640" y2="316" stroke="#0F2D52" stroke-width="2.1" marker-end="url(#arrow-navy)"/>
+<polygon points="539.0,320.0 741.0,320.0 765.0,348 741.0,376.0 539.0,376.0 515.0,348" fill="#1D63B8" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<text x="640" y="339.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Yönetici Menüsü</text>
+<text x="640" y="356.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">(Rol: Yonetici)</text>
+<line x1="1040" y1="292" x2="1040" y2="316" stroke="#0F2D52" stroke-width="2.1" marker-end="url(#arrow-navy)"/>
+<polygon points="939.0,320.0 1141.0,320.0 1165.0,348 1141.0,376.0 939.0,376.0 915.0,348" fill="#1D63B8" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<text x="1040" y="339.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Muhasebe Menüsü</text>
+<text x="1040" y="356.5" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">(Rol: Muhasebe)</text>
+<rect x="95.0" y="421.0" width="250" height="74" rx="6" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<rect x="95.0" y="421.0" width="250" height="24" rx="5" fill="#0F2D52"/>
+<text x="220" y="433.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-02</text>
+<text x="220" y="461.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Çalışan Ana Paneli</text>
+<text x="220" y="478.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">(KPI, Durum &amp; Dekont)</text>
+<rect x="505.0" y="421.0" width="270" height="74" rx="6" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<rect x="505.0" y="421.0" width="270" height="24" rx="5" fill="#0F2D52"/>
+<text x="640" y="433.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-04</text>
+<text x="640" y="461.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Yönetici Onay Kuyruğu</text>
+<text x="640" y="478.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">ve Talep İnceleme</text>
+<rect x="905.0" y="421.0" width="270" height="74" rx="6" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<rect x="905.0" y="421.0" width="270" height="24" rx="5" fill="#0F2D52"/>
+<text x="1040" y="433.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-05</text>
+<text x="1040" y="461.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Muhasebe Kontrol ve</text>
+<text x="1040" y="478.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Ödeme Ekranı</text>
+<line x1="220" y1="376" x2="220" y2="417" stroke="#1D63B8" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="640" y1="376" x2="640" y2="417" stroke="#1D63B8" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="1040" y1="376" x2="1040" y2="417" stroke="#1D63B8" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<rect x="85.0" y="550.0" width="270" height="76" rx="6" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<rect x="85.0" y="550.0" width="270" height="24" rx="5" fill="#0F2D52"/>
+<text x="220" y="562.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-03</text>
+<text x="220" y="591.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Yeni Masraf / Avans Talebi</text>
+<text x="220" y="608.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">ve Kalem Girişi</text>
+<rect x="635.0" y="550.0" width="290" height="76" rx="6" fill="#ECFDF5" stroke="#0F766E" stroke-width="2" filter="url(#shadow)"/>
+<rect x="635.0" y="550.0" width="290" height="24" rx="5" fill="#0F766E"/>
+<text x="780" y="562.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-06</text>
+<text x="780" y="591.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Departman Bütçe ve Masraf</text>
+<text x="780" y="608.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Raporu (R-01 / R-02 / R-03)</text>
+<rect x="1000.0" y="550.0" width="240" height="76" rx="6" fill="#F8FAFC" stroke="#0F2D52" stroke-width="2" filter="url(#shadow)"/>
+<rect x="1000.0" y="550.0" width="240" height="24" rx="5" fill="#0F2D52"/>
+<text x="1120" y="562.0" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">E-07</text>
+<text x="1120" y="591.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Kategori ve Bütçe</text>
+<text x="1120" y="608.5" font-size="12" font-weight="bold" fill="#1A2433" text-anchor="middle" dominant-baseline="central">Tanımları (Parametre)</text>
+<line x1="220" y1="495" x2="220" y2="546" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<rect x="115" y="510" width="210" height="19" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="220" y="519.5" font-size="10.2" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">+ Yeni Talep / Taslağı Düzenle</text>
+<polyline points="640,495 640,522 735,522 735,546" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="615" y="512" width="108" height="19" rx="4" fill="#FFFFFF" stroke="#0F766E"/>
+<text x="669" y="521.5" font-size="10.2" font-weight="bold" fill="#0F766E" text-anchor="middle" dominant-baseline="central">Bütçe Raporu</text>
+<polyline points="985,495 985,522 835,522 835,546" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="858" y="512" width="108" height="19" rx="4" fill="#FFFFFF" stroke="#0F766E"/>
+<text x="912" y="521.5" font-size="10.2" font-weight="bold" fill="#0F766E" text-anchor="middle" dominant-baseline="central">Bütçe Raporu</text>
+<polyline points="1120,495 1120,546" fill="none" stroke="#0F2D52" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<rect x="1055" y="512" width="130" height="19" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="1120" y="521.5" font-size="10.2" font-weight="bold" fill="#0F2D52" text-anchor="middle" dominant-baseline="central">Kategori ve Bütçe</text>
+<rect x="40" y="642" width="1200" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="640" y="656" font-size="11" fill="#334155" text-anchor="middle" dominant-baseline="central">Yüregir Şekil 7.3 Kuralı: Altıgen (⬡) = Menü / Rol Yönlendirici  •  Dikdörtgen (▭) = Uygulama Ekranı (E-01..E-07)  •  Karşılanan İhtiyaçlar: İ-01 .. İ-12</text>
+</svg>

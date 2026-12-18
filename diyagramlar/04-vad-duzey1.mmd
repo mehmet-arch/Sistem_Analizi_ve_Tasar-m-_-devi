@@ -1,0 +1,91 @@
+flowchart LR
+    %% Dış Varlıklar (3 Adet)
+    E1["Çalışan"]
+    E2["Departman Yöneticisi"]
+    E3["Muhasebe Uzmanı"]
+
+    %% 1. Düzey Süreçler (5 Adet)
+    P1(["1.0<br/>Talep ve Fiş Girişi"])
+    P2(["2.0<br/>Bütçe ve Limit Kontrolü"])
+    P3(["3.0<br/>Yönetici Onayı"])
+    P4(["4.0<br/>Muhasebe İnceleme<br/>ve Ödeme"])
+    P5(["5.0<br/>Masraf ve Bütçe<br/>Raporlama"])
+
+    %% Veri Depoları (D1..D6 — VİD ile Birebir Eşleşme)
+    D1[("D1 | Departmanlar")]
+    D2[("D2 | Çalışanlar")]
+    D3[("D3 | Masraf Kategorileri")]
+    D4[("D4 | Masraf Talepleri")]
+    D5[("D5 | Masraf Kalemleri")]
+    D6[("D6 | Onay ve Ödeme Kayıtları")]
+
+    %% 12 Dış Veri Akışı (0. Düzey Bağlam VAD ile %100 Dengeli)
+    E1 -- "F1: masraf/avans talep ve fiş bilgileri" --> P1
+    P1 -- "F2: talep durumu ve dekont bilgisi" --> E1
+    P2 -- "F3: belge/limit kontrol uyarısı" --> E1
+
+    E2 -- "F4: yönetici onay/ret kararı" --> P3
+    P3 -- "F5: onay bekleyen talep ve bütçe özeti" --> E2
+    E2 -- "F6: departman rapor isteği" --> P5
+    P5 -- "F7: departman bütçe ve masraf raporu" --> E2
+
+    E3 -- "F8: kategori, bütçe ve çalışan parametreleri" --> P2
+    E3 -- "F9: muhasebe kontrol ve ödeme dekontu" --> P4
+    P4 -- "F10: onaylı ödeme kuyruğu ve belge özeti" --> E3
+    E3 -- "F11: kurumsal rapor isteği" --> P5
+    P5 -- "F12: kurumsal bütçe ve masraf raporu" --> E3
+
+    %% Süreç -> Süreç İç Akışları
+    P1 -- "onaya gönderilen talep özeti" --> P2
+    P2 -- "kontrolü geçen talep ve kural uyarıları" --> P3
+    P3 -- "yönetici onaylı talep" --> P4
+
+    %% Süreç 1.0 <-> Veri Depoları
+    D2 -- "çalışan profil bilgisi" --> P1
+    D3 -- "kategori listesi" --> P1
+    D4 -- "mevcut talep durumu" --> P1
+    D6 -- "onay notu ve dekont bilgisi" --> P1
+    P1 -- "yeni/taslak talep kaydı" --> D4
+    P1 -- "harcama kalem kayıtları" --> D5
+
+    %% Süreç 2.0 <-> Veri Depoları
+    P2 -- "güncel departman bütçesi" --> D1
+    P2 -- "güncel çalışan/IBAN kaydı" --> D2
+    P2 -- "güncel kategori üst limiti" --> D3
+    D1 -- "aylık bütçe tavanı" --> P2
+    D3 -- "üst limit ve belge zorunluluğu" --> P2
+    D4 -- "departman aylık harcama toplamı" --> P2
+    D5 -- "kalem tutar ve belge durumu" --> P2
+    P2 -- "kontrol sonrası durum güncellemesi" --> D4
+
+    %% Süreç 3.0 <-> Veri Depoları
+    D1 -- "departman bütçe bilgisi" --> P3
+    D2 -- "talep sahibi ve yönetici bilgisi" --> P3
+    D4 -- "onay bekleyen talepler" --> P3
+    D5 -- "talep kalem detayları" --> P3
+    P3 -- "onay/ret durum güncellemesi" --> D4
+    P3 -- "yönetici onay/ret kaydı" --> D6
+
+    %% Süreç 4.0 <-> Veri Depoları
+    D2 -- "çalışan IBAN ve muhasebe bilgisi" --> P4
+    D4 -- "inceleme/ödeme bekleyen talepler" --> P4
+    D5 -- "fiş ve belge numaraları" --> P4
+    D6 -- "önceki onay geçmişi" --> P4
+    P4 -- "onaylandı/ödendi/reddedildi durumu" --> D4
+    P4 -- "muhasebe kontrol ve ödeme dekont kaydı" --> D6
+
+    %% Süreç 5.0 <-> Veri Depoları
+    D1 -- "departman bütçe verisi" --> P5
+    D2 -- "çalışan-departman eşleşmesi" --> P5
+    D3 -- "kategori tanımları" --> P5
+    D4 -- "talep tutar ve durum verisi" --> P5
+    D5 -- "kategori bazlı kalem tutarları" --> P5
+    D6 -- "ödeme tarih ve dekont verisi" --> P5
+
+    classDef entityStyle fill:#F8FAFC,stroke:#0F2D52,stroke-width:2px,color:#0F2D52,font-weight:bold
+    classDef procStyle fill:#0F2D52,stroke:#0F2D52,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef storeStyle fill:#EFF6FF,stroke:#1D63B8,stroke-width:2px,color:#1A2433,font-weight:bold
+
+    class E1,E2,E3 entityStyle
+    class P1,P2,P3,P4,P5 procStyle
+    class D1,D2,D3,D4,D5,D6 storeStyle

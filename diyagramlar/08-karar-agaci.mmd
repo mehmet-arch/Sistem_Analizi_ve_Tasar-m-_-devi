@@ -1,0 +1,48 @@
+flowchart LR
+    K1{"K1: Zorunlu belge<br/>ve belge_no<br/>eksiksiz mi?"}
+
+    R1["R1 (8 kombinasyon)<br/>A4: Direkt Ret / Eksik Belge İadesi<br/>(Durum 'Taslak' kalır)"]
+
+    K2{"K2: Tüm kalemler<br/>kategori ust_limit<br/>dahilinde mi?"}
+
+    K3A{"K3: Departman aylık<br/>bütçesi yeterli mi?"}
+    K3B{"K3: Departman aylık<br/>bütçesi yeterli mi?"}
+
+    K4A{"K4: Toplam tutar<br/>≤ 5.000 TL mi?"}
+    K4B{"K4: Toplam tutar<br/>≤ 5.000 TL mi?"}
+
+    R2["R2 (1 kombinasyon)<br/>A1: Standart Yönetici Onayına İlet<br/>(Yonetici_Onayinda)"]
+    R3["R3 (1 kombinasyon)<br/>A1 + A3: Yöneticiye İlet +<br/>Muhasebe Ön İnceleme (> 5.000 TL)"]
+    R6["R6 (2 kombinasyon)<br/>A1 + A3: Yöneticiye İlet +<br/>Muhasebe Ön İnceleme (Bütçe Aşımı)"]
+
+    R4["R4 (1 kombinasyon)<br/>A1 + A2: Yöneticiye İlet +<br/>Ek Gerekçe / Üst Limit Uyarısı"]
+    R5["R5 (1 kombinasyon)<br/>A1 + A2 + A3: Yöneticiye İlet +<br/>Üst Limit Uyarısı + Muhasebe Ön İnceleme (> 5.000 TL)"]
+    R7["R7 (2 kombinasyon)<br/>A1 + A2 + A3: Yöneticiye İlet +<br/>Üst Limit Uyarısı + Muhasebe Ön İnceleme (Bütçe Aşımı)"]
+
+    K1 -- "Hayır" --> R1
+    K1 -- "Evet" --> K2
+
+    K2 -- "Evet" --> K3A
+    K2 -- "Hayır" --> K3B
+
+    K3A -- "Evet" --> K4A
+    K3A -- "Hayır" --> R6
+
+    K4A -- "Evet" --> R2
+    K4A -- "Hayır" --> R3
+
+    K3B -- "Evet" --> K4B
+    K3B -- "Hayır" --> R7
+
+    K4B -- "Evet" --> R4
+    K4B -- "Hayır" --> R5
+
+    classDef condStyle fill:#FEF3C7,stroke:#B45309,stroke-width:2px,color:#78350F,font-weight:bold
+    classDef errStyle fill:#FEE2E2,stroke:#B91C1C,stroke-width:2px,color:#991B1B,font-weight:bold
+    classDef okStyle fill:#DCFCE7,stroke:#15803D,stroke-width:2px,color:#14532D,font-weight:bold
+    classDef warnStyle fill:#FFF7ED,stroke:#C2410C,stroke-width:2px,color:#7C2D12
+
+    class K1,K2,K3A,K3B,K4A,K4B condStyle
+    class R1 errStyle
+    class R2 okStyle
+    class R3,R4,R5,R6,R7 warnStyle

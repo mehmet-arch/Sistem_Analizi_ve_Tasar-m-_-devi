@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="780" viewBox="0 0 1480 780">
+  <defs>
+    <style>
+      text { font-family: Liberation Sans, DejaVu Sans, Arial, sans-serif; }
+      .mono { font-family: Liberation Mono, DejaVu Sans Mono, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2D52"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D63B8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect x="0" y="0" width="1480" height="780" fill="#FFFFFF"/>
+  
+  <rect x="0" y="0" width="1480" height="62" fill="#0F2D52"/>
+  <text x="28" y="25" font-size="18" font-weight="bold" fill="#FFFFFF">Karar Ağacı — Masraf / Avans Onay ve Yönlendirme Kuralları</text>
+  <text x="28" y="46" font-size="12" fill="#CBD5E1">Yüregir Şekil 7.6 (7.4.2) | 4 Koşul (K1–K4) • 7 Sadeleştirilmiş Kural (R1–R7) • 2⁴ = 16 Kombinasyonun Tamamı Kapsanır</text>
+
+<polyline points="225,310 260,310 260,122 1061,122" fill="none" stroke="#B91C1C" stroke-width="2" marker-end="url(#arrow-red)"/>
+<rect x="294" y="112" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1"/>
+<text x="316" y="121" font-size="10" font-weight="bold" fill="#B91C1C" text-anchor="middle" dominant-baseline="central">Hayır</text>
+<polyline points="225,310 261.0,310 261.0,469.5 293,469.5" fill="none" stroke="#15803D" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="239.0" y="459.5" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1"/>
+<text x="261.0" y="468.5" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Evet</text>
+<polyline points="473,469.5 514.0,469.5 514.0,332.5 551,332.5" fill="none" stroke="#15803D" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="492.0" y="322.5" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1"/>
+<text x="514.0" y="331.5" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Evet</text>
+<polyline points="473,469.5 514.0,469.5 514.0,606.5 551,606.5" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-amber)"/>
+<rect x="492.0" y="596.5" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+<text x="514.0" y="605.5" font-size="10" font-weight="bold" fill="#B45309" text-anchor="middle" dominant-baseline="central">Hayır</text>
+<polyline points="735,332.5 776.5,332.5 776.5,267.0 814,267.0" fill="none" stroke="#15803D" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="754.5" y="257.0" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1"/>
+<text x="776.5" y="266.0" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Evet</text>
+<polyline points="735,332.5 900.0,332.5 900.0,398 1061,398" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-amber)"/>
+<rect x="878.0" y="388" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+<text x="900.0" y="397" font-size="10" font-weight="bold" fill="#B45309" text-anchor="middle" dominant-baseline="central">Hayır</text>
+<polyline points="982,267.0 1023.5,267.0 1023.5,224 1061,224" fill="none" stroke="#15803D" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="1001.5" y="214" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1"/>
+<text x="1023.5" y="223" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Evet</text>
+<polyline points="982,267.0 1023.5,267.0 1023.5,310 1061,310" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-amber)"/>
+<rect x="1001.5" y="300" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+<text x="1023.5" y="309" font-size="10" font-weight="bold" fill="#B45309" text-anchor="middle" dominant-baseline="central">Hayır</text>
+<polyline points="735,606.5 776.5,606.5 776.5,541.0 814,541.0" fill="none" stroke="#15803D" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="754.5" y="531.0" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1"/>
+<text x="776.5" y="540.0" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Evet</text>
+<polyline points="735,606.5 900.0,606.5 900.0,672 1061,672" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-amber)"/>
+<rect x="878.0" y="662" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+<text x="900.0" y="671" font-size="10" font-weight="bold" fill="#B45309" text-anchor="middle" dominant-baseline="central">Hayır</text>
+<polyline points="982,541.0 1023.5,541.0 1023.5,498 1061,498" fill="none" stroke="#15803D" stroke-width="2" marker-end="url(#arrow-green)"/>
+<rect x="1001.5" y="488" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1"/>
+<text x="1023.5" y="497" font-size="10" font-weight="bold" fill="#15803D" text-anchor="middle" dominant-baseline="central">Evet</text>
+<polyline points="982,541.0 1023.5,541.0 1023.5,584 1061,584" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrow-amber)"/>
+<rect x="1001.5" y="574" width="44" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+<text x="1023.5" y="583" font-size="10" font-weight="bold" fill="#B45309" text-anchor="middle" dominant-baseline="central">Hayır</text>
+<polygon points="135,264.0 225.0,310 135,356.0 45.0,310" fill="#FEF3C7" stroke="#B45309" stroke-width="2" filter="url(#shadow)"/>
+<text x="135" y="296.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">K1: Zorunlu belge</text>
+<text x="135" y="310.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">ve belge_no</text>
+<text x="135" y="324.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">eksiksiz mi?</text>
+<polygon points="385,423.5 473.0,469.5 385,515.5 297.0,469.5" fill="#FEF3C7" stroke="#B45309" stroke-width="2" filter="url(#shadow)"/>
+<text x="385" y="455.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">K2: Tüm kalemler</text>
+<text x="385" y="469.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">kategori ust_limit</text>
+<text x="385" y="483.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">dahilinde mi?</text>
+<polygon points="645,288.5 735.0,332.5 645,376.5 555.0,332.5" fill="#FEF3C7" stroke="#B45309" stroke-width="2" filter="url(#shadow)"/>
+<text x="645" y="318.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">K3: Departman</text>
+<text x="645" y="332.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">aylık bütçesi</text>
+<text x="645" y="346.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">yeterli mi?</text>
+<polygon points="645,562.5 735.0,606.5 645,650.5 555.0,606.5" fill="#FEF3C7" stroke="#B45309" stroke-width="2" filter="url(#shadow)"/>
+<text x="645" y="592.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">K3: Departman</text>
+<text x="645" y="606.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">aylık bütçesi</text>
+<text x="645" y="620.5" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">yeterli mi?</text>
+<polygon points="900,226.0 982.0,267.0 900,308.0 818.0,267.0" fill="#FEF3C7" stroke="#B45309" stroke-width="2" filter="url(#shadow)"/>
+<text x="900" y="260.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">K4: Toplam tutar</text>
+<text x="900" y="274.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">≤ 5.000 TL mi?</text>
+<polygon points="900,500.0 982.0,541.0 900,582.0 818.0,541.0" fill="#FEF3C7" stroke="#B45309" stroke-width="2" filter="url(#shadow)"/>
+<text x="900" y="534.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">K4: Toplam tutar</text>
+<text x="900" y="548.0" font-size="10.5" font-weight="bold" fill="#78350F" text-anchor="middle" dominant-baseline="central">≤ 5.000 TL mi?</text>
+<rect x="1065" y="89.0" width="385" height="66" rx="7" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="104.0" font-size="11.5" font-weight="bold" fill="#991B1B" dominant-baseline="central">R1 (8 kombinasyon) → A4</text>
+<text x="1077" y="125.8" font-size="10.5" font-weight="normal" fill="#991B1B" text-anchor="start" dominant-baseline="central">Direkt Ret / Eksik Belge İadesi</text>
+<text x="1077" y="140.2" font-size="10.5" font-weight="normal" fill="#991B1B" text-anchor="start" dominant-baseline="central">Gönderim engellenir (durum = &#x27;Taslak&#x27; kalır)</text>
+<rect x="1065" y="191.0" width="385" height="66" rx="7" fill="#DCFCE7" stroke="#15803D" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="206.0" font-size="11.5" font-weight="bold" fill="#14532D" dominant-baseline="central">R2 (1 kombinasyon) → A1</text>
+<text x="1077" y="227.8" font-size="10.5" font-weight="normal" fill="#14532D" text-anchor="start" dominant-baseline="central">Standart Yönetici Onayına İlet</text>
+<text x="1077" y="242.2" font-size="10.5" font-weight="normal" fill="#14532D" text-anchor="start" dominant-baseline="central">durum = &#x27;Yonetici_Onayinda&#x27; (0 uyarı)</text>
+<rect x="1065" y="277.0" width="385" height="66" rx="7" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="292.0" font-size="11.5" font-weight="bold" fill="#7C2D12" dominant-baseline="central">R3 (1 kombinasyon) → A1 + A3</text>
+<text x="1077" y="313.8" font-size="10.5" font-weight="normal" fill="#7C2D12" text-anchor="start" dominant-baseline="central">Yöneticiye İlet + Muhasebe Ön İnceleme İşareti</text>
+<text x="1077" y="328.2" font-size="10.5" font-weight="normal" fill="#7C2D12" text-anchor="start" dominant-baseline="central">(Yüksek Tutar &gt; 5.000 TL kademeli onay)</text>
+<rect x="1065" y="365.0" width="385" height="66" rx="7" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="380.0" font-size="11.5" font-weight="bold" fill="#7C2D12" dominant-baseline="central">R6 (2 kombinasyon) → A1 + A3</text>
+<text x="1077" y="401.8" font-size="10.5" font-weight="normal" fill="#7C2D12" text-anchor="start" dominant-baseline="central">Yöneticiye İlet + Muhasebe Ön İnceleme İşareti</text>
+<text x="1077" y="416.2" font-size="10.5" font-weight="normal" fill="#7C2D12" text-anchor="start" dominant-baseline="central">(Departman Bütçe Aşımı uyarısı)</text>
+<rect x="1065" y="465.0" width="385" height="66" rx="7" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="480.0" font-size="11.5" font-weight="bold" fill="#7C2D12" dominant-baseline="central">R4 (1 kombinasyon) → A1 + A2</text>
+<text x="1077" y="501.8" font-size="10.5" font-weight="normal" fill="#7C2D12" text-anchor="start" dominant-baseline="central">Yöneticiye İlet + Ek Gerekçe / Üst Limit Uyarısı</text>
+<text x="1077" y="516.2" font-size="10.5" font-weight="normal" fill="#7C2D12" text-anchor="start" dominant-baseline="central">(Kategori ust_limit aşımı bayrağı)</text>
+<rect x="1065" y="551.0" width="385" height="66" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="566.0" font-size="11.5" font-weight="bold" fill="#7F1D1D" dominant-baseline="central">R5 (1 kombinasyon) → A1 + A2 + A3</text>
+<text x="1077" y="587.8" font-size="10.5" font-weight="normal" fill="#7F1D1D" text-anchor="start" dominant-baseline="central">Yöneticiye İlet + Üst Limit Uyarısı +</text>
+<text x="1077" y="602.2" font-size="10.5" font-weight="normal" fill="#7F1D1D" text-anchor="start" dominant-baseline="central">Muhasebe Ön İnceleme (&gt; 5.000 TL)</text>
+<rect x="1065" y="639.0" width="385" height="66" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" filter="url(#shadow)"/>
+<text x="1077" y="654.0" font-size="11.5" font-weight="bold" fill="#7F1D1D" dominant-baseline="central">R7 (2 kombinasyon) → A1 + A2 + A3</text>
+<text x="1077" y="675.8" font-size="10.5" font-weight="normal" fill="#7F1D1D" text-anchor="start" dominant-baseline="central">Yöneticiye İlet + Üst Limit Uyarısı +</text>
+<text x="1077" y="690.2" font-size="10.5" font-weight="normal" fill="#7F1D1D" text-anchor="start" dominant-baseline="central">Muhasebe Ön İnceleme (Bütçe Aşımı)</text>
+<rect x="35" y="724" width="1410" height="38" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="740.0" y="743" font-size="11.5" font-weight="bold" fill="#334155" text-anchor="middle" dominant-baseline="central">Kapsam Doğrulaması: 8 + 1 + 1 + 2 + 1 + 1 + 2 = 16 = 2⁴ kombinasyon (Çakışma yok, boşluk yok)  •  Karşılanan İhtiyaçlar: İ-04, İ-05, İ-06, İ-07</text>
+</svg>

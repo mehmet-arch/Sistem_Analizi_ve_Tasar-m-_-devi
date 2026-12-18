@@ -1,0 +1,83 @@
+classDiagram
+    direction TB
+
+    class Departman {
+        -int departman_id
+        -string departman_kodu
+        -string departman_adi
+        -real aylik_butce
+        -string yonetici_adi
+        +kalanButceHesapla(ay: string) real
+        +butceGuncelle(yeniButce: real) void
+    }
+
+    class Calisan {
+        -int calisan_id
+        -int departman_id
+        -string sicil_no
+        -string ad_soyad
+        -string eposta
+        -string rol
+        -string unvan
+        -string iban
+        -int aktif_mi
+        +kimlikDogrula(eposta: string) bool
+        +ibanGuncelle(yeniIban: string) void
+    }
+
+    class MasrafKategorisi {
+        -int kategori_id
+        -string kategori_kodu
+        -string kategori_adi
+        -real ust_limit
+        -int belge_zorunlu
+        +limitKontrolEt(tutar: real) bool
+        +limitGuncelle(yeniLimit: real) void
+    }
+
+    class MasrafTalebi {
+        -int talep_id
+        -int calisan_id
+        -string talep_no
+        -string talep_turu
+        -date talep_tarihi
+        -string aciklama
+        -real toplam_tutar
+        -string durum
+        +toplamTutarHesapla() real
+        +onayaGonder() string
+        +durumGuncelle(yeniDurum: string) void
+    }
+
+    class MasrafKalemi {
+        -int kalem_id
+        -int talep_id
+        -int kategori_id
+        -date harcama_tarihi
+        -string satici_adi
+        -string belge_no
+        -real tutar
+        -int belge_ekli
+        -string kalem_aciklama
+        +belgeGecerliMi() bool
+    }
+
+    class OnayOdeme {
+        -int islem_id
+        -int talep_id
+        -int islem_yapan_id
+        -string asama
+        -string karar
+        -datetime islem_tarihi
+        -string aciklama
+        -string dekont_no
+        +onayKaydet() void
+        +odemeDekontKaydet(dekontNo: string) void
+    }
+
+    Departman "1" o-- "1..*" Calisan : barındırır
+    Calisan "1" --> "0..*" MasrafTalebi : oluşturur
+    MasrafTalebi "1" *-- "1..*" MasrafKalemi : içerir
+    MasrafKategorisi "1" --> "0..*" MasrafKalemi : sınıflandırır
+    MasrafTalebi "1" *-- "0..*" OnayOdeme : işlem görür
+    Calisan "1" --> "0..*" OnayOdeme : gerçekleştirir

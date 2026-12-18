@@ -1,0 +1,21 @@
+gantt
+    title EgeMasraf Proje Takvimi (Toplam 8 Saat — 18–25 Aralık 2026)
+    dateFormat YYYY-MM-DD HH:mm
+    axisFormat %d.%m %H:%M
+
+    section Oturum 1 – 18.12 (2 Saat Ders)
+    Konu onayı ve kurum profili (20 dk)                         :p1, 2026-12-18 13:00, 20m
+    Sistem teklifi, SWOT, KBF, ASA, NŞD ve Gantt (100 dk)       :p2, after p1, 100m
+    Aşama 1 Ara Teslim                                          :milestone, m1, after p2, 0m
+
+    section Ders Dışı – 18–24.12 (4 Saat)
+    Simüle görüşme, anket, belge inceleme, İhtiyaçlar (45 dk)   :a1, 2026-12-21 13:00, 45m
+    İFAD, VAD, VİD, Sözlük, Akış, Karar, UML ve RAD (105 dk)    :a2, after a1, 105m
+    Ekran Hiyerarşisi, Stitch, R-01 ve Çapraz Listeler (60 dk)  :t1, after a2, 60m
+    Fiziksel SQLite şeması - 01-tablolar.sql (30 dk)            :t2, after t1, 30m
+
+    section Oturum 2 – 25.12 (2 Saat Ders)
+    Örnek veri, sorgular ve T-01..T-08 testleri (45 dk)         :u1, 2026-12-25 13:00, 45m
+    Sistem Tasarım Dosyası PDF birleştirme ve kontrol (30 dk)   :u2, after u1, 30m
+    Bireysel sunum ve canlı veritabanı gösterimi (45 dk)        :u3, after u2, 45m
+    Final Teslim ve Sunum                                       :milestone, m2, after u3, 0m

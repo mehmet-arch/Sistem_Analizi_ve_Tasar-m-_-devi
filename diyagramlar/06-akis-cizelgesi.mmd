@@ -1,0 +1,48 @@
+flowchart TD
+    START(["Başla"])
+    READ[/"Talep ve harcama kalemlerini oku<br/>(talep_id, kalemler, departman bütçesi)"/]
+
+    K1{"K1: belge_zorunlu = 1 olan<br/>tüm kalemlerde belge_ekli = 1 ve<br/>belge_no dolu mu?"}
+    A4[/"A4: Hata — Eksik zorunlu belge / belge_no<br/>Gönderim engellenir (durum = 'Taslak' kalır)"/]
+
+    K2{"K2: Her kalem tutarı<br/>kategori ust_limit<br/>dahilinde mi?"}
+    A2["A2: Uyarı İşaretle<br/>Ek Gerekçe / Kategori Üst Limit Aşımı"]
+
+    K3{"K3: departman_aylik_harcama +<br/>talep.toplam_tutar ≤<br/>departman.aylik_butce mi?"}
+    A3B["A3: Uyarı İşaretle<br/>Departman Bütçe Aşımı —<br/>Muhasebe Ön İnceleme"]
+
+    K4{"K4: talep.toplam_tutar<br/>≤ 5.000 TL mi?"}
+    A3T["A3: İşaretle<br/>Yüksek Tutar (> 5.000 TL) —<br/>Muhasebe Ön İnceleme"]
+
+    A1["A1: Durumu 'Yonetici_Onayinda' yap<br/>ve Departman Yöneticisine İlet"]
+    OUT[/"Kullanıcıya gönderim onayı ve<br/>varsa kural uyarılarını göster"/]
+    BITIR(["Bitir"])
+
+    START --> READ --> K1
+    K1 -- "Hayır" --> A4 --> BITIR
+    K1 -- "Evet" --> K2
+
+    K2 -- "Hayır" --> A2 --> K3
+    K2 -- "Evet" --> K3
+
+    K3 -- "Hayır" --> A3B --> K4
+    K3 -- "Evet" --> K4
+
+    K4 -- "Hayır" --> A3T --> A1
+    K4 -- "Evet" --> A1
+
+    A1 --> OUT --> BITIR
+
+    classDef termStyle fill:#0F2D52,stroke:#0F2D52,color:#FFFFFF,font-weight:bold
+    classDef ioStyle fill:#EFF6FF,stroke:#1D63B8,color:#1A2433
+    classDef decStyle fill:#FEF3C7,stroke:#B45309,stroke-width:2px,color:#78350F,font-weight:bold
+    classDef warnStyle fill:#FFF7ED,stroke:#C2410C,color:#7C2D12
+    classDef errStyle fill:#FEE2E2,stroke:#B91C1C,stroke-width:2px,color:#991B1B,font-weight:bold
+    classDef okStyle fill:#DCFCE7,stroke:#15803D,stroke-width:2px,color:#14532D,font-weight:bold
+
+    class START,BITIR termStyle
+    class READ,OUT ioStyle
+    class K1,K2,K3,K4 decStyle
+    class A2,A3B,A3T warnStyle
+    class A4 errStyle
+    class A1 okStyle

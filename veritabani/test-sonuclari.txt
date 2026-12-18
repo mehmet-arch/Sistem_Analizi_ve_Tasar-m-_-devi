@@ -1,0 +1,231 @@
+========================================================================================
+EgeMasraf — Kurumsal Masraf, Harcama ve Avans Onay Sistemi
+SQLite Canlı Doğrulama, Sorgu Çıktıları ve Test Sonuçları Raporu
+========================================================================================
+SQLite CLI Sürümü : 3.50.6 2025-09-22 18:50:24 9cc554372371e07bf01d8070a64d461ac85b91be6eef0e642ed129a0c7fa8105 (64-bit)
+Python sqlite3    : 3.45.1
+Veritabanı Durumu : Sıfırdan boş veritabanı (fresh empty SQLite DB)
+
+[OK] sqlite3 -bail < veritabani/01-tablolar.sql -> Çıkış kodu: 0 (Hata: 0)
+[OK] sqlite3 -bail < veritabani/02-ornek-veri.sql -> Çıkış kodu: 0 (Hata: 0)
+[OK] sqlite3 -bail < veritabani/03-sorgular.sql -> Çıkış kodu: 0 (Hata: 0)
+
+----------------------------------------------------------------------------------------
+1. ŞEMA, SATIR SAYISI VE BÜTÜNLÜK DOĞRULAMASI
+----------------------------------------------------------------------------------------
++-------------------+-------------+--------------+------------+
+| Tablo Adı         | Alan Sayısı | Kayıt Sayısı | Durum      |
++-------------------+-------------+--------------+------------+
+| departman         | 5           | 6            | OK (>= 6)  |
+| calisan           | 9           | 12           | OK (>= 6)  |
+| masraf_kategorisi | 5           | 6            | OK (>= 6)  |
+| masraf_talebi     | 8           | 11           | OK (>= 6)  |
+| masraf_kalemi     | 9           | 23           | OK (>= 6)  |
+| onay_odeme        | 8           | 21           | OK (>= 6)  |
+| TOPLAM (6 Tablo)  | 44          | 79           | 3NF Uyumlu |
++-------------------+-------------+--------------+------------+
+PRAGMA foreign_key_check : 0 ihlal (TEMİZ)
+PRAGMA integrity_check   : ok
+Talep-Kalem Tutar Uyumu  : 0 tutarsızlık (11/11 talep kuruşu kuruşuna eşleşti)
+
+----------------------------------------------------------------------------------------
+2. RAPOR VE ANALİZ SORGULARI ÇIKTILARI (veritabani/03-sorgular.sql)
+----------------------------------------------------------------------------------------
+
+### SORGU 1 (R-01 ANA RAPOR): Departman Bazlı Aylık Bütçe ve Masraf Özet Raporu (6 satır)
++----------------+---------------------------------+----------------+--------------+----------------+------------------------+-----------------+----------------+------------------+----------------+
+| departman_kodu | departman_adi                   | yonetici_adi   | talep_sayisi | aylik_butce_tl | gerceklesen_harcama_tl | odenen_tutar_tl | kalan_butce_tl | kullanim_yuzdesi | butce_durumu   |
++----------------+---------------------------------+----------------+--------------+----------------+------------------------+-----------------+----------------+------------------+----------------+
+| IK             | İnsan Kaynakları ve İdari İşler | Deniz Şahin    | 2            | 35000.0        | 28700.0                | 14900.0         | 6300.0         | 82.0             | Uyari (>= %80) |
+| BILGI          | Bilgi Teknolojileri             | Burak Kaya     | 1            | 45000.0        | 8400.0                 | 8400.0          | 36600.0        | 18.67            | Normal         |
+| SAHA           | Saha Mühendisliği               | Kerem Aydın    | 2            | 120000.0       | 12050.0                | 12050.0         | 107950.0       | 10.04            | Normal         |
+| SATIS          | Satış ve İş Geliştirme          | Selin Yılmaz   | 1            | 85000.0        | 6350.0                 | 0.0             | 78650.0        | 7.47             | Normal         |
+| LOJ            | Lojistik Operasyonları          | Hakan Demirtaş | 2            | 110000.0       | 8100.0                 | 4900.0          | 101900.0       | 7.36             | Normal         |
+| MUH            | Muhasebe ve Finans              | Zeynep Karaca  | 0            | 25000.0        | 0.0                    | 0.0             | 25000.0        | 0.0              | Normal         |
++----------------+---------------------------------+----------------+--------------+----------------+------------------------+-----------------+----------------+------------------+----------------+
+
+### SORGU 2: Bekleyen Yönetici ve Muhasebe Onay Kuyruğu (4 satır)
++---------------+------------+--------------+----------+-------------+----------------+----------------+----------------------------+--------------+-----------------+---------------------+---------------------------+
+| talep_no      | talep_turu | talep_tarihi | sicil_no | calisan_adi | departman_kodu | yonetici_adi   | calisan_iban               | kalem_sayisi | toplam_tutar_tl | durum               | onay_seviyesi             |
++---------------+------------+--------------+----------+-------------+----------------+----------------+----------------------------+--------------+-----------------+---------------------+---------------------------+
+| MSF-2026-0003 | Masraf     | 2026-12-08   | EGE-1007 | Merve Özkan | LOJ            | Hakan Demirtaş | TR120006200041800006291007 | 2            | 3200.0          | Onaylandi           | Standart Onay             |
+| MSF-2026-0004 | Masraf     | 2026-12-10   | EGE-1008 | Caner Kılıç | SATIS          | Selin Yılmaz   | TR120006200041800006291008 | 2            | 6350.0          | Muhasebe_Incelemede | Kademeli Onay (>5.000 TL) |
+| MSF-2026-0010 | Masraf     | 2026-12-11   | EGE-1010 | Elif Aksoy  | IK             | Deniz Şahin    | TR120006200041800006291010 | 4            | 13800.0         | Onaylandi           | Kademeli Onay (>5.000 TL) |
+| MSF-2026-0005 | Masraf     | 2026-12-12   | EGE-1009 | Buse Çelik  | BILGI          | Burak Kaya     | TR120006200041800006291009 | 2            | 2150.0          | Yonetici_Onayinda   | Standart Onay             |
++---------------+------------+--------------+----------+-------------+----------------+----------------+----------------------------+--------------+-----------------+---------------------+---------------------------+
+
+### SORGU 3 (R-02): Kategori Bazlı Harcama Dağılımı ve Üst Limit İhlal Kontrolü (6 satır)
++---------------+-----------------------------------+--------------+--------------+--------------+-------------------+--------------+---------------+------------------+----------------------+
+| kategori_kodu | kategori_adi                      | ust_limit_tl | belge_kurali | kalem_sayisi | toplam_harcama_tl | ort_kalem_tl | maks_kalem_tl | limit_asan_kalem | denetim_durumu       |
++---------------+-----------------------------------+--------------+--------------+--------------+-------------------+--------------+---------------+------------------+----------------------+
+| KONAK         | Otel ve Konaklama                 | 6000.0       | Zorunlu      | 4            | 20200.0           | 5050.0       | 5900.0        | 0                | Limit Dahilinde      |
+| SAHA          | Saha Sarf ve Teknik Malzeme       | 5000.0       | Zorunlu      | 5            | 19600.0           | 3920.0       | 4900.0        | 0                | Limit Dahilinde      |
+| ULASIM        | Şehir İçi / Şehirler Arası Ulaşım | 3500.0       | Zorunlu      | 5            | 12350.0           | 2470.0       | 3500.0        | 0                | Limit Dahilinde      |
+| YAKIT         | Akaryakıt ve Araç Gideri          | 4000.0       | Zorunlu      | 3            | 8650.0            | 2883.33      | 3450.0        | 0                | Limit Dahilinde      |
+| YEMEK         | Yemek ve İaşe                     | 1500.0       | Zorunlu      | 4            | 7250.0            | 1812.5       | 2800.0        | 2                | Ust Limit Ihlali Var |
+| DIGER         | Küçük İdari ve Harcırah Gideri    | 750.0        | Istege Bagli | 1            | 500.0             | 500.0        | 500.0         | 0                | Limit Dahilinde      |
++---------------+-----------------------------------+--------------+--------------+--------------+-------------------+--------------+---------------+------------------+----------------------+
+
+### SORGU 4 (R-03): Onay ve Ödeme Süreç Denetim Dökümü (21 satır)
++---------------+----------------+--------------+-----------------+------------------+------------+----------------+-------------+---------------------+----------------+
+| talep_no      | departman_kodu | talep_sahibi | toplam_tutar_tl | asama            | karar      | islem_yapan    | yetkili_rol | islem_tarihi        | dekont_no      |
++---------------+----------------+--------------+-----------------+------------------+------------+----------------+-------------+---------------------+----------------+
+| MSF-2026-0001 | SAHA           | Emre Arslan  | 4650.0          | Yonetici_Onayi   | Onaylandi  | Kerem Aydın    | Yonetici    | 2026-12-02 15:20:00 | -              |
+| MSF-2026-0001 | SAHA           | Emre Arslan  | 4650.0          | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-03 10:15:00 | -              |
+| AVN-2026-0009 | IK             | Elif Aksoy   | 14900.0         | Yonetici_Onayi   | Onaylandi  | Deniz Şahin    | Yonetici    | 2026-12-03 16:00:00 | -              |
+| AVN-2026-0009 | IK             | Elif Aksoy   | 14900.0         | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-04 11:30:00 | -              |
+| MSF-2026-0001 | SAHA           | Emre Arslan  | 4650.0          | Odeme            | Odendi     | Murat Koç      | Muhasebe    | 2026-12-04 14:30:00 | DKT-202612-001 |
+| MSF-2026-0011 | BILGI          | Buse Çelik   | 8400.0          | Yonetici_Onayi   | Onaylandi  | Burak Kaya     | Yonetici    | 2026-12-04 15:40:00 | -              |
+| MSF-2026-0011 | BILGI          | Buse Çelik   | 8400.0          | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-05 10:50:00 | -              |
+| AVN-2026-0009 | IK             | Elif Aksoy   | 14900.0         | Odeme            | Odendi     | Murat Koç      | Muhasebe    | 2026-12-05 15:10:00 | DKT-202612-004 |
+| AVN-2026-0002 | SAHA           | Emre Arslan  | 7400.0          | Yonetici_Onayi   | Onaylandi  | Kerem Aydın    | Yonetici    | 2026-12-05 16:45:00 | -              |
+| AVN-2026-0002 | SAHA           | Emre Arslan  | 7400.0          | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-06 11:00:00 | -              |
+| AVN-2026-0002 | SAHA           | Emre Arslan  | 7400.0          | Odeme            | Odendi     | Murat Koç      | Muhasebe    | 2026-12-07 09:40:00 | DKT-202612-002 |
+| MSF-2026-0011 | BILGI          | Buse Çelik   | 8400.0          | Odeme            | Odendi     | Murat Koç      | Muhasebe    | 2026-12-07 13:15:00 | DKT-202612-005 |
+| MSF-2026-0003 | LOJ            | Merve Özkan  | 3200.0          | Yonetici_Onayi   | Onaylandi  | Hakan Demirtaş | Yonetici    | 2026-12-08 17:10:00 | -              |
+| MSF-2026-0003 | LOJ            | Merve Özkan  | 3200.0          | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-09 13:25:00 | -              |
+| MSF-2026-0004 | SATIS          | Caner Kılıç  | 6350.0          | Yonetici_Onayi   | Onaylandi  | Selin Yılmaz   | Yonetici    | 2026-12-10 18:00:00 | -              |
+| MSF-2026-0010 | IK             | Elif Aksoy   | 13800.0         | Yonetici_Onayi   | Onaylandi  | Deniz Şahin    | Yonetici    | 2026-12-11 17:30:00 | -              |
+| MSF-2026-0010 | IK             | Elif Aksoy   | 13800.0         | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-12 14:00:00 | -              |
+| AVN-2026-0006 | IK             | Elif Aksoy   | 2800.0          | Yonetici_Onayi   | Reddedildi | Deniz Şahin    | Yonetici    | 2026-12-14 16:15:00 | -              |
+| MSF-2026-0007 | LOJ            | Merve Özkan  | 4900.0          | Yonetici_Onayi   | Onaylandi  | Hakan Demirtaş | Yonetici    | 2026-12-15 14:30:00 | -              |
+| MSF-2026-0007 | LOJ            | Merve Özkan  | 4900.0          | Muhasebe_Kontrol | Onaylandi  | Zeynep Karaca  | Muhasebe    | 2026-12-16 10:45:00 | -              |
+| MSF-2026-0007 | LOJ            | Merve Özkan  | 4900.0          | Odeme            | Odendi     | Murat Koç      | Muhasebe    | 2026-12-17 11:20:00 | DKT-202612-003 |
++---------------+----------------+--------------+-----------------+------------------+------------+----------------+-------------+---------------------+----------------+
+
+### SORGU 5: Çalışan Bazlı Onaylanma ve Ortalama Ödeme Süresi Analizi (KBF-01) (5 satır)
++----------+-------------+----------------+--------------+--------------+------------------+------------------+----------------+--------------------+
+| sicil_no | calisan_adi | departman_kodu | toplam_talep | odenen_talep | reddedilen_talep | odenen_toplam_tl | ort_odeme_gunu | kbf01_durum        |
++----------+-------------+----------------+--------------+--------------+------------------+------------------+----------------+--------------------+
+| EGE-1010 | Elif Aksoy  | IK             | 3            | 1            | 1                | 14900.0          | 2.0            | Hedefte (<= 3 gun) |
+| EGE-1006 | Emre Arslan | SAHA           | 2            | 2            | 0                | 12050.0          | 2.0            | Hedefte (<= 3 gun) |
+| EGE-1009 | Buse Çelik  | BILGI          | 2            | 1            | 0                | 8400.0           | 3.0            | Hedefte (<= 3 gun) |
+| EGE-1007 | Merve Özkan | LOJ            | 2            | 1            | 0                | 4900.0           | 2.0            | Hedefte (<= 3 gun) |
+| EGE-1008 | Caner Kılıç | SATIS          | 2            | 0            | 0                | 0.0              |                | Odeme Bekliyor     |
++----------+-------------+----------------+--------------+--------------+------------------+------------------+----------------+--------------------+
+
+### SORGU 6: Belge Zorunlu Kategorilerde Eksik Fiş, Mükerrer Belge ve İş Kuralı (11 satır)
++---------------+----------------+---------------------+-----------------+----------+---------------------+-------------+----------------+---------------------------------------------------------+
+| talep_no      | departman_kodu | durum               | toplam_tutar_tl | k1_belge | k2_limit            | k3_butce    | k4_esik        | karar_kurali                                            |
++---------------+----------------+---------------------+-----------------+----------+---------------------+-------------+----------------+---------------------------------------------------------+
+| MSF-2026-0001 | SAHA           | Odendi              | 4650.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | E (<=5.000 TL) | R2: Standart Yonetici Onayi (A1)                        |
+| AVN-2026-0002 | SAHA           | Odendi              | 7400.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | H (>5.000 TL)  | R3: Yonetici + Muhasebe On Inc. >5.000 TL (A1+A3)       |
+| MSF-2026-0003 | LOJ            | Onaylandi           | 3200.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | E (<=5.000 TL) | R2: Standart Yonetici Onayi (A1)                        |
+| MSF-2026-0004 | SATIS          | Muhasebe_Incelemede | 6350.0          | E (Tam)  | H (UST_LIMIT_ASIMI) | E (Yeterli) | H (>5.000 TL)  | R5: Yonetici + Ek Gerekce + Muhasebe On Inc. (A1+A2+A3) |
+| MSF-2026-0005 | BILGI          | Yonetici_Onayinda   | 2150.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | E (<=5.000 TL) | R2: Standart Yonetici Onayi (A1)                        |
+| AVN-2026-0006 | IK             | Reddedildi          | 2800.0          | E (Tam)  | H (UST_LIMIT_ASIMI) | E (Yeterli) | E (<=5.000 TL) | R4: Yonetici + Ek Gerekce Uyarisi (A1+A2)               |
+| MSF-2026-0007 | LOJ            | Odendi              | 4900.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | E (<=5.000 TL) | R2: Standart Yonetici Onayi (A1)                        |
+| MSF-2026-0008 | SATIS          | Taslak              | 1450.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | E (<=5.000 TL) | R2: Standart Yonetici Onayi (A1)                        |
+| AVN-2026-0009 | IK             | Odendi              | 14900.0         | E (Tam)  | E (Uygun)           | E (Yeterli) | H (>5.000 TL)  | R3: Yonetici + Muhasebe On Inc. >5.000 TL (A1+A3)       |
+| MSF-2026-0010 | IK             | Onaylandi           | 13800.0         | E (Tam)  | E (Uygun)           | E (Yeterli) | H (>5.000 TL)  | R3: Yonetici + Muhasebe On Inc. >5.000 TL (A1+A3)       |
+| MSF-2026-0011 | BILGI          | Odendi              | 8400.0          | E (Tam)  | E (Uygun)           | E (Yeterli) | H (>5.000 TL)  | R3: Yonetici + Muhasebe On Inc. >5.000 TL (A1+A3)       |
++---------------+----------------+---------------------+-----------------+----------+---------------------+-------------+----------------+---------------------------------------------------------+
+
+----------------------------------------------------------------------------------------
+3. TEST SPESİFİKASYONU CANLI YÜRÜTME SONUÇLARI (veritabani/04-testler.sql — T-01 .. T-08)
+----------------------------------------------------------------------------------------
+
+>>> T-01 (İ-02, İ-03, İ-07) — Standart Akış (K1=E, K2=E, K3=E, K4=E -> Kural R2)
++---------+---------------+--------------+--------------+--------------+----------------+----------------+------------------+-----------------+
+| test_no | talep_no      | kalem_sayisi | kalem_toplam | talep_toplam | k1_eksik_belge | k2_limit_asimi | k3_butce_yeterli | k4_esik_altinda |
++---------+---------------+--------------+--------------+--------------+----------------+----------------+------------------+-----------------+
+| T-01    | MSF-2026-0099 | 2            | 2400.0       | 2400.0       | 0              | 0              | E                | E               |
++---------+---------------+--------------+--------------+--------------+----------------+----------------+------------------+-----------------+
++------------+---------------+--------------+-------------------+
+| test_no    | talep_no      | toplam_tutar | durum             |
++------------+---------------+--------------+-------------------+
+| T-01-SONUC | MSF-2026-0099 | 2400.0       | Yonetici_Onayinda |
++------------+---------------+--------------+-------------------+
+
+>>> T-02 (İ-04) — Eksik Zorunlu Belge İadesi (K1=H -> Kural R1 / A4)
+
+>>> T-02a (NEGATİF KISIT TESTİ)
+SQLite Hata Çıktısı : IntegrityError: CHECK constraint failed: ck_masraf_kalemi_belge_no
+Sonuç               : GEÇTİ (PASS) — Geçersiz işlem beklenen kısıtla engellendi.
+
+>>> T-02b (İŞ KURALI K1=H TESTİ — Beklenen: EKSIK_ZORUNLU_BELGE, durum = 'Taslak')
++---------+---------------+---------------+---------------+------------+----------+---------------------+--------------+
+| test_no | talep_no      | kategori_kodu | belge_zorunlu | belge_ekli | belge_no | k1_sonuc            | guncel_durum |
++---------+---------------+---------------+---------------+------------+----------+---------------------+--------------+
+| T-02b   | MSF-2026-0100 | YAKIT         | 1             | 0          | NULL     | EKSIK_ZORUNLU_BELGE | Taslak       |
++---------+---------------+---------------+---------------+------------+----------+---------------------+--------------+
+
+>>> T-03 (İ-05) — Kategori Üst Limit Aşımı Kontrolü (K2=H -> Kural R4 / R5)
++---------+---------------+---------------+--------------+----------------+----------------+-----------------+---------------------------------------------+
+| test_no | talep_no      | kategori_kodu | ust_limit_tl | kalem_tutar_tl | asim_tutari_tl | k2_sonuc        | beklenen_eylem                              |
++---------+---------------+---------------+--------------+----------------+----------------+-----------------+---------------------------------------------+
+| T-03    | MSF-2026-0004 | YEMEK         | 1500.0       | 1850.0         | 350.0          | UST_LIMIT_ASIMI | A2: Ek Gerekce / Ust Limit Uyarisi Isaretle |
++---------+---------------+---------------+--------------+----------------+----------------+-----------------+---------------------------------------------+
+
+>>> T-04 (İ-06) — Departman Aylık Bütçe Aşımı Kontrolü (K3=H -> Kural R6 / A3)
++---------+----------------+----------------+-------------------+---------------+----------------+-----------------------------------------+
+| test_no | departman_kodu | aylik_butce_tl | mevcut_harcama_tl | yeni_talep_tl | kalan_butce_tl | k3_sonuc                                |
++---------+----------------+----------------+-------------------+---------------+----------------+-----------------------------------------+
+| T-04    | MUH            | 25000.0        | 0.0               | 28000.0       | -3000.0        | BUTCE_ASIMI (Muhasebe On Inceleme - A3) |
++---------+----------------+----------------+-------------------+---------------+----------------+-----------------------------------------+
+
+>>> T-05 (İ-07) — Yüksek Tutar (>5.000 TL) Kademeli Onay (K4=H -> Kural R3 / A3)
++---------+---------------+-----------------+----------+----------+-----------------------------------+---------------------------------------------+
+| test_no | talep_no      | toplam_tutar_tl | k1_belge | k2_limit | k4_sonuc                          | karar_kurali                                |
++---------+---------------+-----------------+----------+----------+-----------------------------------+---------------------------------------------+
+| T-05    | AVN-2026-0002 | 7400.0          | E        | E        | YUKSEK_TUTAR_MUHASEBE_ON_INCELEME | R3: Yonetici + Muhasebe On Inceleme (A1+A3) |
++---------+---------------+-----------------+----------+----------+-----------------------------------+---------------------------------------------+
+
+>>> T-06 (İ-08, İ-09, İ-10) — Uçtan Uca Onay -> Muhasebe -> Ödeme ve Dekont Kaydı
++---------+---------------+-------------+------------------+-----------+---------------+----------------+
+| test_no | talep_no      | final_durum | asama            | karar     | islem_yapan   | dekont_no      |
++---------+---------------+-------------+------------------+-----------+---------------+----------------+
+| T-06    | MSF-2026-0005 | Odendi      | Yonetici_Onayi   | Onaylandi | Burak Kaya    | -              |
+| T-06    | MSF-2026-0005 | Odendi      | Muhasebe_Kontrol | Onaylandi | Zeynep Karaca | -              |
+| T-06    | MSF-2026-0005 | Odendi      | Odeme            | Odendi    | Murat Koç     | DKT-202612-099 |
++---------+---------------+-------------+------------------+-----------+---------------+----------------+
+
+>>> T-07a (NEGATİF KISIT TESTİ)
+SQLite Hata Çıktısı : IntegrityError: CHECK constraint failed: tutar > 0
+Sonuç               : GEÇTİ (PASS) — Geçersiz işlem beklenen kısıtla engellendi.
+
+>>> T-07b (NEGATİF KISIT TESTİ)
+SQLite Hata Çıktısı : IntegrityError: CHECK constraint failed: ck_onay_odeme_dekont_zorunlu
+Sonuç               : GEÇTİ (PASS) — Geçersiz işlem beklenen kısıtla engellendi.
+
+>>> T-07c (NEGATİF KISIT TESTİ)
+SQLite Hata Çıktısı : IntegrityError: UNIQUE constraint failed: masraf_kalemi.satici_adi, masraf_kalemi.belge_no
+Sonuç               : GEÇTİ (PASS) — Geçersiz işlem beklenen kısıtla engellendi.
+
+>>> T-07d (NEGATİF KISIT TESTİ)
+SQLite Hata Çıktısı : IntegrityError: CHECK constraint failed: rol IN ('Calisan', 'Yonetici', 'Muhasebe')
+Sonuç               : GEÇTİ (PASS) — Geçersiz işlem beklenen kısıtla engellendi.
+
+>>> T-07e (NEGATİF KISIT TESTİ)
+SQLite Hata Çıktısı : IntegrityError: CHECK constraint failed: ck_onay_odeme_asama_karar
+Sonuç               : GEÇTİ (PASS) — Geçersiz işlem beklenen kısıtla engellendi.
+
+>>> T-08 (İ-11, İ-12) — R-01 Rapor Doğrulama ve Departman Bütçe Güncelleme Testi
++-------------+----------------+----------------+----------------+----------------+------------------+
+| test_asama  | departman_kodu | aylik_butce_tl | gerceklesen_tl | kalan_butce_tl | kullanim_yuzdesi |
++-------------+----------------+----------------+----------------+----------------+------------------+
+| T-08-ONCESI | SAHA           | 120000.0       | 12050.0        | 107950.0       | 10.04            |
++-------------+----------------+----------------+----------------+----------------+------------------+
++--------------+----------------+----------------+----------------+----------------+------------------+
+| test_asama   | departman_kodu | aylik_butce_tl | gerceklesen_tl | kalan_butce_tl | kullanim_yuzdesi |
++--------------+----------------+----------------+----------------+----------------+------------------+
+| T-08-SONRASI | SAHA           | 130000.0       | 12050.0        | 117950.0       | 9.27             |
++--------------+----------------+----------------+----------------+----------------+------------------+
+
+----------------------------------------------------------------------------------------
+4. TEST ÖZET TABLOSU (T-01 .. T-08 — %100 KARAR DALI KAPSAMI)
+----------------------------------------------------------------------------------------
++---------+------------------+-----------------------------+--------------+-----------------------------------------------------------------------------+
+| Test No | İhtiyaç          | Akış Dalı / Kapsam          | Durum        | Canlı Doğrulama Özeti                                                       |
++---------+------------------+-----------------------------+--------------+-----------------------------------------------------------------------------+
+| T-01    | İ-02, İ-03, İ-07 | K1=E, K2=E, K3=E, K4=E (R2) | GEÇTİ (PASS) | MSF-2026-0099 (2 kalem, 2.400 TL) 0 uyarı ile Yonetici_Onayinda oldu        |
+| T-02    | İ-04             | K1=H (R1 / A4)              | GEÇTİ (PASS) | T-02a CHECK engeli; T-02b EKSIK_ZORUNLU_BELGE ve durum='Taslak'             |
+| T-03    | İ-05             | K2=H (R4 / R5 / A2)         | GEÇTİ (PASS) | MSF-2026-0004 YEMEK 1.850 > 1.500 -> UST_LIMIT_ASIMI (+350 TL)              |
+| T-04    | İ-06             | K3=H (R6 / A3)              | GEÇTİ (PASS) | MUH 25.000 TL bütçeye 28.000 TL talep -> kalan_butce = -3.000,00 TL         |
+| T-05    | İ-07             | K4=H (R3 / A3)              | GEÇTİ (PASS) | AVN-2026-0002 (7.400 TL) -> YUKSEK_TUTAR_MUHASEBE_ON_INCELEME               |
+| T-06    | İ-08, İ-09, İ-10 | Uçtan Uca Onay & Ödeme      | GEÇTİ (PASS) | MSF-2026-0005 3 aşama loglandı -> Odendi, DKT-202612-099                    |
+| T-07    | İ-01, İ-04, İ-09 | Negatif Kısıtlar (5/5)      | GEÇTİ (PASS) | Negatif tutar, dekontsuz ödeme, mükerrer fiş, geçersiz rol/karar reddedildi |
+| T-08    | İ-11, İ-12       | R-01 & Bütçe Güncelleme     | GEÇTİ (PASS) | SAHA bütçe 120k->130k; kalan_butce 107.950->117.950 (+10.000 TL)            |
++---------+------------------+-----------------------------+--------------+-----------------------------------------------------------------------------+
+
+GENEL DOĞRULAMA SONUCU: 8/8 TEST BAŞARILI (0 HATA — TÜM KISIT VE RAPORLAR DOĞRULANDI)

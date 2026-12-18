@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-18T09:00:00.000Z" agent="EgeMasraf Diagram Engineer" version="24.7.17" type="device">
+  <diagram id="vad-duzey1-gs" name="1. Düzey VAD (Gane-Sarson)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1180" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="&lt;b&gt;EgeMasraf — 1. Düzey Veri Akış Diyagramı (Gane-Sarson, Yüregir Şekil 6.5)&lt;/b&gt;&lt;br/&gt;3 Dış Varlık • 5 Süreç (1.0–5.0) • 6 Veri Deposu (D1–D6) • 12 Dış Akış (F1–F12, %100 Dengeli)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F2D52;strokeColor=#0F2D52;fontColor=#FFFFFF;fontFamily=Liberation Sans;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1580" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Çalışan&lt;br/&gt;&lt;i&gt;(Dış Varlık)&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="165" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="Departman Yöneticisi&lt;br/&gt;&lt;i&gt;(Dış Varlık)&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="490" width="165" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Muhasebe Uzmanı&lt;br/&gt;&lt;i&gt;(Dış Varlık)&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="770" width="165" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="1.0" style="shape=swimlane;rounded=1;arcSize=16;startSize=28;whiteSpace=wrap;html=1;fillColor=#0F2D52;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#FFFFFF;collapsible=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="110" width="240" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Talep ve Fiş Girişi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="6">
+          <mxGeometry x="4" y="30" width="232" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="2.0" style="shape=swimlane;rounded=1;arcSize=16;startSize=28;whiteSpace=wrap;html=1;fillColor=#0F2D52;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#FFFFFF;collapsible=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="300" width="240" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Bütçe ve Limit Kontrolü" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="8">
+          <mxGeometry x="4" y="30" width="232" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="3.0" style="shape=swimlane;rounded=1;arcSize=16;startSize=28;whiteSpace=wrap;html=1;fillColor=#0F2D52;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#FFFFFF;collapsible=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="495" width="240" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="Yönetici Onayı" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="10">
+          <mxGeometry x="4" y="30" width="232" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="4.0" style="shape=swimlane;rounded=1;arcSize=16;startSize=28;whiteSpace=wrap;html=1;fillColor=#0F2D52;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#FFFFFF;collapsible=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="690" width="240" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="Muhasebe İnceleme&lt;br/&gt;ve Ödeme" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="12">
+          <mxGeometry x="4" y="30" width="232" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="5.0" style="shape=swimlane;rounded=1;arcSize=16;startSize=28;whiteSpace=wrap;html=1;fillColor=#0F2D52;strokeColor=#0F2D52;strokeWidth=2;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#FFFFFF;collapsible=0;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="885" width="240" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="Masraf ve Bütçe&lt;br/&gt;Raporlama" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="14">
+          <mxGeometry x="4" y="30" width="232" height="69" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#EFF6FF;strokeColor=#1D63B8;strokeWidth=2;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="110" width="290" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="D1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#DBEAFE;strokeColor=#1D63B8;strokeWidth=1.5;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="16">
+          <mxGeometry x="0" y="0" width="50" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="Departmanlar&lt;br/&gt;&lt;i&gt;(departman)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#1A2433;" vertex="1" parent="16">
+          <mxGeometry x="52" y="4" width="234" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#EFF6FF;strokeColor=#1D63B8;strokeWidth=2;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="260" width="290" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="D2" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#DBEAFE;strokeColor=#1D63B8;strokeWidth=1.5;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="19">
+          <mxGeometry x="0" y="0" width="50" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="Çalışanlar&lt;br/&gt;&lt;i&gt;(calisan)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#1A2433;" vertex="1" parent="19">
+          <mxGeometry x="52" y="4" width="234" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#EFF6FF;strokeColor=#1D63B8;strokeWidth=2;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="410" width="290" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="23" value="D3" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#DBEAFE;strokeColor=#1D63B8;strokeWidth=1.5;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="22">
+          <mxGeometry x="0" y="0" width="50" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="24" value="Masraf Kategorileri&lt;br/&gt;&lt;i&gt;(masraf_kategorisi)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#1A2433;" vertex="1" parent="22">
+          <mxGeometry x="52" y="4" width="234" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="25" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#EFF6FF;strokeColor=#1D63B8;strokeWidth=2;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="560" width="290" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="26" value="D4" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#DBEAFE;strokeColor=#1D63B8;strokeWidth=1.5;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="25">
+          <mxGeometry x="0" y="0" width="50" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="27" value="Masraf Talepleri&lt;br/&gt;&lt;i&gt;(masraf_talebi)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#1A2433;" vertex="1" parent="25">
+          <mxGeometry x="52" y="4" width="234" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="28" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#EFF6FF;strokeColor=#1D63B8;strokeWidth=2;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="710" width="290" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="29" value="D5" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#DBEAFE;strokeColor=#1D63B8;strokeWidth=1.5;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="28">
+          <mxGeometry x="0" y="0" width="50" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="30" value="Masraf Kalemleri&lt;br/&gt;&lt;i&gt;(masraf_kalemi)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#1A2433;" vertex="1" parent="28">
+          <mxGeometry x="52" y="4" width="234" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="31" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#EFF6FF;strokeColor=#1D63B8;strokeWidth=2;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="860" width="290" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="32" value="D6" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#DBEAFE;strokeColor=#1D63B8;strokeWidth=1.5;fontFamily=Liberation Sans;fontSize=13;fontStyle=1;fontColor=#0F2D52;" vertex="1" parent="31">
+          <mxGeometry x="0" y="0" width="50" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="33" value="Onay ve Ödeme Kayıtları&lt;br/&gt;&lt;i&gt;(onay_odeme)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Liberation Sans;fontSize=12;fontStyle=1;fontColor=#1A2433;" vertex="1" parent="31">
+          <mxGeometry x="52" y="4" width="234" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="34" value="F1: masraf/avans talep ve fiş bilgileri" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1D63B8;strokeWidth=1.8;fontColor=#1D63B8;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="3" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="145"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="35" value="F2: talep durumu ve dekont bilgisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803D;strokeWidth=1.8;fontColor=#15803D;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="6" target="3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="36" value="F3: belge/limit kontrol uyarısı" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803D;strokeWidth=1.8;fontColor=#15803D;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="8" target="3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="325"/>
+              <mxPoint x="380" y="235"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="37" value="F4: yönetici onay/ret kararı" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1D63B8;strokeWidth=1.8;fontColor=#1D63B8;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="4" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="525"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="38" value="F5: onay bekleyen talep ve bütçe özeti" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803D;strokeWidth=1.8;fontColor=#15803D;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="10" target="4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="565"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="39" value="F6: departman rapor isteği" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1D63B8;strokeWidth=1.8;fontColor=#1D63B8;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="4" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="610"/>
+              <mxPoint x="280" y="905"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="40" value="F7: departman bütçe ve masraf raporu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803D;strokeWidth=1.8;fontColor=#15803D;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="14" target="4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="930"/>
+              <mxPoint x="250" y="630"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="41" value="F8: kategori, bütçe ve çalışan parametreleri" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1D63B8;strokeWidth=1.8;fontColor=#1D63B8;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="5" target="8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="790"/>
+              <mxPoint x="225" y="375"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42" value="F9: muhasebe kontrol ve ödeme dekontu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1D63B8;strokeWidth=1.8;fontColor=#1D63B8;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="5" target="12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="825"/>
+              <mxPoint x="320" y="725"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="43" value="F10: onaylı ödeme kuyruğu ve belge özeti" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803D;strokeWidth=1.8;fontColor=#15803D;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="12" target="5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="765"/>
+              <mxPoint x="350" y="860"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="44" value="F11: kurumsal rapor isteği" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1D63B8;strokeWidth=1.8;fontColor=#1D63B8;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="5" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="955"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="45" value="F12: kurumsal bütçe ve masraf raporu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803D;strokeWidth=1.8;fontColor=#15803D;fontStyle=1;fontSize=10;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="14" target="5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="975"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="46" value="onaya gönderilen talep özeti" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2D52;strokeWidth=2;fontColor=#78350F;fontStyle=1;fontSize=10;labelBackgroundColor=#FEF3C7;endArrow=classic;endFill=1;" edge="1" parent="1" source="6" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="47" value="kontrolü geçen talep ve kural uyarıları" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2D52;strokeWidth=2;fontColor=#78350F;fontStyle=1;fontSize=10;labelBackgroundColor=#FEF3C7;endArrow=classic;endFill=1;" edge="1" parent="1" source="8" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="48" value="yönetici onaylı talep" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F2D52;strokeWidth=2;fontColor=#78350F;fontStyle=1;fontSize=10;labelBackgroundColor=#FEF3C7;endArrow=classic;endFill=1;" edge="1" parent="1" source="10" target="12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="49" value="çalışan profil bilgisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="19" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="272"/>
+              <mxPoint x="1120" y="125"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="50" value="kategori listesi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="22" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1140" y="422"/>
+              <mxPoint x="1140" y="145"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="51" value="yeni/taslak talep kaydı" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="6" target="25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="165"/>
+              <mxPoint x="1060" y="570"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52" value="harcama kalem kayıtları" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="6" target="28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="185"/>
+              <mxPoint x="1040" y="720"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="53" value="onay notu ve dekont bilgisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="31" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="872"/>
+              <mxPoint x="1260" y="200"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="54" value="aylık bütçe tavanı / güncel bütçe" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="8" target="16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="315"/>
+              <mxPoint x="980" y="138"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="55" value="güncel çalışan/IBAN kaydı" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="8" target="19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="335"/>
+              <mxPoint x="1000" y="290"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="56" value="üst limit ve belge zorunluluğu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="8" target="22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="355"/>
+              <mxPoint x="1020" y="440"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="57" value="aylık harcama / durum güncelleme" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="8" target="25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="375"/>
+              <mxPoint x="960" y="588"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58" value="kalem tutar ve belge durumu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="28" target="8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="735"/>
+              <mxPoint x="1180" y="392"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="59" value="departman bütçe bilgisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="16" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="155"/>
+              <mxPoint x="1200" y="510"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="60" value="talep sahibi ve yönetici" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="19" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="305"/>
+              <mxPoint x="1160" y="530"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="61" value="bekleyen talepler / onay-ret" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="10" target="25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="550"/>
+              <mxPoint x="940" y="602"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="62" value="talep kalem detayları" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="28" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="750"/>
+              <mxPoint x="1100" y="570"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="63" value="yönetici onay/ret kaydı" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="10" target="31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="590"/>
+              <mxPoint x="920" y="882"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="64" value="çalışan IBAN bilgisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="19" target="12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="320"/>
+              <mxPoint x="1220" y="705"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="65" value="ödeme kuyruğu / ödendi durumu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="12" target="25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="725"/>
+              <mxPoint x="900" y="618"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="66" value="fiş ve belge numaraları" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="28" target="12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="765"/>
+              <mxPoint x="1080" y="745"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="67" value="onay geçmişi / ödeme dekont kaydı" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="12" target="31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="775"/>
+              <mxPoint x="880" y="900"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="68" value="departman bütçe verisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="16" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280" y="170"/>
+              <mxPoint x="1280" y="895"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="69" value="çalışan-departman eşleşmesi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="19" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1240" y="328"/>
+              <mxPoint x="1240" y="915"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="70" value="kategori tanımları" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="22" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="465"/>
+              <mxPoint x="1150" y="935"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="71" value="talep tutar ve durum verisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="25" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="625"/>
+              <mxPoint x="1050" y="955"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="72" value="kategori bazlı kalem tutarları" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="28" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="778"/>
+              <mxPoint x="990" y="972"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="73" value="ödeme tarih ve dekont verisi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.4;fontColor=#334155;fontSize=9.5;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="31" target="14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="915"/>
+              <mxPoint x="1100" y="985"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74" value="&lt;b&gt;VAD Doğrulama:&lt;/b&gt; 12/12 Dış Akış (F1–F12) 0. Düzey Bağlam VAD ile birebir dengeli  •  D1–D6 ↔ 6 VİD Tablosu  •  Karar kutusu, Dış↔Dış ve Depo↔Depo bağlantısı YOKTUR.  •  &lt;b&gt;İhtiyaçlar:&lt;/b&gt; İ-01 .. İ-12" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#334155;fontFamily=Liberation Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1085" width="1580" height="48" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

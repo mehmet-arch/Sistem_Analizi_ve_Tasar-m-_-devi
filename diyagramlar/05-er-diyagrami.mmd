@@ -1,0 +1,69 @@
+erDiagram
+    departman ||--|{ calisan : "barındırır"
+    calisan ||--o{ masraf_talebi : "oluşturur"
+    masraf_talebi ||--|{ masraf_kalemi : "içerir"
+    masraf_kategorisi ||--o{ masraf_kalemi : "sınıflandırır"
+    masraf_talebi ||--o{ onay_odeme : "işlem görür"
+    calisan ||--o{ onay_odeme : "gerçekleştirir"
+
+    departman {
+        INTEGER departman_id PK "AUTOINCREMENT"
+        TEXT departman_kodu UK "UNIQUE, 2..10"
+        TEXT departman_adi "NOT NULL, 2..80"
+        REAL aylik_butce "CHECK > 0"
+        TEXT yonetici_adi "NOT NULL, 3..80"
+    }
+
+    calisan {
+        INTEGER calisan_id PK "AUTOINCREMENT"
+        INTEGER departman_id FK "departman.departman_id"
+        TEXT sicil_no UK "UNIQUE, 4..20"
+        TEXT ad_soyad "NOT NULL, 3..80"
+        TEXT eposta UK "UNIQUE, 6..120"
+        TEXT rol "Calisan|Yonetici|Muhasebe"
+        TEXT unvan "NOT NULL, 2..80"
+        TEXT iban "TR + 24 hane"
+        INTEGER aktif_mi "0 veya 1"
+    }
+
+    masraf_kategorisi {
+        INTEGER kategori_id PK "AUTOINCREMENT"
+        TEXT kategori_kodu UK "UNIQUE, 2..15"
+        TEXT kategori_adi "NOT NULL, 2..60"
+        REAL ust_limit "CHECK > 0"
+        INTEGER belge_zorunlu "0 veya 1"
+    }
+
+    masraf_talebi {
+        INTEGER talep_id PK "AUTOINCREMENT"
+        INTEGER calisan_id FK "calisan.calisan_id"
+        TEXT talep_no UK "UNIQUE, 6..25"
+        TEXT talep_turu "Masraf|Avans"
+        DATE talep_tarihi "ISO YYYY-MM-DD"
+        TEXT aciklama "NOT NULL, 5..500"
+        REAL toplam_tutar "CHECK >= 0"
+        TEXT durum "6 iş akışı durumu"
+    }
+
+    masraf_kalemi {
+        INTEGER kalem_id PK "AUTOINCREMENT"
+        INTEGER talep_id FK "masraf_talebi.talep_id"
+        INTEGER kategori_id FK "masraf_kategorisi.kategori_id"
+        DATE harcama_tarihi "ISO YYYY-MM-DD"
+        TEXT satici_adi "NOT NULL, 2..100"
+        TEXT belge_no UK "Kısmi UNIQUE (satici_adi, belge_no)"
+        REAL tutar "CHECK > 0"
+        INTEGER belge_ekli "0 veya 1"
+        TEXT kalem_aciklama "NULL izinli, <=250"
+    }
+
+    onay_odeme {
+        INTEGER islem_id PK "AUTOINCREMENT"
+        INTEGER talep_id FK "masraf_talebi.talep_id"
+        INTEGER islem_yapan_id FK "calisan.calisan_id"
+        TEXT asama "Yonetici_Onayi|Muhasebe_Kontrol|Odeme"
+        TEXT karar "Onaylandi|Reddedildi|Odendi"
+        DATETIME islem_tarihi "ISO YYYY-MM-DD HH:MM:SS"
+        TEXT aciklama "NULL izinli, <=400"
+        TEXT dekont_no "Odeme aşamasında zorunlu"
+    }
